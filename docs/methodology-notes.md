@@ -1,6 +1,6 @@
 # Warmpath Methodology Notes
 
-This file tracks architecture decisions, sourcing terms compliance, exact dataset counts, and the nine required headings for the Methodology Google Doc:
+This file tracks architecture decisions, sourcing terms compliance, exact dataset counts (85 startups, 124 people, 1,716 claims, 5 rejected examples), hours spent (**5 hours**), and the nine required headings for the Methodology Google Doc (full draft in `docs/methodology-doc.md`):
 
 1. **Approach** — Receipts-first cold emailing: every sentence carries claim IDs; deterministic grounding checker blocks ungrounded lines.
 2. **Data sourcing** — Strictly permitted public sources (Wikidata SPARQL CC0, YC OSS public directory, GitHub unauthenticated public API, founder blogs, `robots.txt`-checked company pages). No sites that forbid scraping.
