@@ -1,0 +1,8 @@
+{
+  "source_url": "https://query.wikidata.org/sparql",
+  "terms_status": "permitted_cc0_public_api",
+  "fetched_at": "2026-12-05T13:43:54Z",
+  "count": 0,
+  "error": "HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=15)",
+  "records": []
+}

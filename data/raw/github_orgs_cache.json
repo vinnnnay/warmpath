@@ -1,0 +1,596 @@
+{
+  "appsmithorg": {
+    "org": "appsmithorg",
+    "url": "https://github.com/appsmithorg",
+    "languages": [],
+    "top_repos": [
+      {
+        "name": "kite-claude-plugin",
+        "stars": 0,
+        "description": "Kite plugin for Claude",
+        "html_url": "https://github.com/appsmithorg/kite-claude-plugin"
+      },
+      {
+        "name": "higgsfield-mcp-kite-agents-guide",
+        "stars": 0,
+        "description": "",
+        "html_url": "https://github.com/appsmithorg/higgsfield-mcp-kite-agents-guide"
+      },
+      {
+        "name": "kami-skill-coverage-audit-reading-edition-1788333263",
+        "stars": 0,
+        "description": "Readable Kami Parchment edition of the Kite Skill Coverage Audit",
+        "html_url": "https://github.com/appsmithorg/kami-skill-coverage-audit-reading-edition-1788333263"
+      },
+      {
+        "name": "kami-skill-coverage-audit-reading-edition-2026",
+        "stars": 0,
+        "description": "Kami-style readable edition of the Kite Skill Coverage Audit.",
+        "html_url": "https://github.com/appsmithorg/kami-skill-coverage-audit-reading-edition-2026"
+      },
+      {
+        "name": "kami-skill-coverage-audit-reading-edition",
+        "stars": 0,
+        "description": "Kami-style readable edition of the Kite Skill Coverage Audit.",
+        "html_url": "https://github.com/appsmithorg/kami-skill-coverage-audit-reading-edition"
+      }
+    ]
+  },
+  "hasura": {
+    "org": "hasura",
+    "url": "https://github.com/hasura",
+    "languages": [
+      "JavaScript",
+      "Python"
+    ],
+    "top_repos": [
+      {
+        "name": "ai-chat-exporter",
+        "stars": 0,
+        "description": "",
+        "html_url": "https://github.com/hasura/ai-chat-exporter"
+      },
+      {
+        "name": "insert-ordered-containers",
+        "stars": 0,
+        "description": "",
+        "html_url": "https://github.com/hasura/insert-ordered-containers"
+      },
+      {
+        "name": "promptql-multiplayer-bots",
+        "stars": 0,
+        "description": "",
+        "html_url": "https://github.com/hasura/promptql-multiplayer-bots"
+      },
+      {
+        "name": "promptql-bot-playground",
+        "stars": 0,
+        "description": "Cool bot recipies for PromptQL",
+        "html_url": "https://github.com/hasura/promptql-bot-playground"
+      },
+      {
+        "name": "jev-test-datasets",
+        "stars": 1,
+        "description": "Public repo containing generated synthetic data to test jev from typesafe",
+        "html_url": "https://github.com/hasura/jev-test-datasets"
+      }
+    ]
+  },
+  "chatwoot": {
+    "org": "chatwoot",
+    "url": "https://github.com/chatwoot",
+    "languages": [
+      "Ruby",
+      "JavaScript",
+      "Python",
+      "Go"
+    ],
+    "top_repos": [
+      {
+        "name": "tools",
+        "stars": 1,
+        "description": "Tools for Captain",
+        "html_url": "https://github.com/chatwoot/tools"
+      },
+      {
+        "name": "viz",
+        "stars": 1,
+        "description": "Visualization library for Chatwoot Apps",
+        "html_url": "https://github.com/chatwoot/viz"
+      },
+      {
+        "name": "chatwoot-sdk-python",
+        "stars": 8,
+        "description": "Official Chatwoot SDK for Python",
+        "html_url": "https://github.com/chatwoot/chatwoot-sdk-python"
+      },
+      {
+        "name": "faultline",
+        "stars": 31,
+        "description": "An open-source AI agent for infrastructure debugging.",
+        "html_url": "https://github.com/chatwoot/faultline"
+      },
+      {
+        "name": "cli",
+        "stars": 11,
+        "description": "CLI for Chatwoot",
+        "html_url": "https://github.com/chatwoot/cli"
+      }
+    ]
+  },
+  "SigNoz": {
+    "org": "SigNoz",
+    "url": "https://github.com/SigNoz",
+    "languages": [
+      "HTML",
+      "Go",
+      "JavaScript",
+      "Jinja"
+    ],
+    "top_repos": [
+      {
+        "name": "observability-mcp-bench",
+        "stars": 1,
+        "description": " Reproducible Open benchmark for observability MCP servers on real incident questions which compares Datadog, SigNoz, Grafana, Dash0, ClickStack and Sentry",
+        "html_url": "https://github.com/SigNoz/observability-mcp-bench"
+      },
+      {
+        "name": "primus.tools",
+        "stars": 0,
+        "description": "",
+        "html_url": "https://github.com/SigNoz/primus.tools"
+      },
+      {
+        "name": "baseplate.go",
+        "stars": 2,
+        "description": "A baseplate for Go!",
+        "html_url": "https://github.com/SigNoz/baseplate.go"
+      },
+      {
+        "name": "sbshot",
+        "stars": 1,
+        "description": "",
+        "html_url": "https://github.com/SigNoz/sbshot"
+      },
+      {
+        "name": "signoz-semantic-conventions",
+        "stars": 0,
+        "description": "",
+        "html_url": "https://github.com/SigNoz/signoz-semantic-conventions"
+      }
+    ]
+  },
+  "makeplane": {
+    "org": "makeplane",
+    "url": "https://github.com/makeplane",
+    "languages": [
+      "Python",
+      "Shell",
+      "HCL"
+    ],
+    "top_repos": [
+      {
+        "name": "prismoid",
+        "stars": 13,
+        "description": "Prismoid: a self-hosted AI factory that plans, runs and verifies work with sandboxed agents.",
+        "html_url": "https://github.com/makeplane/prismoid"
+      },
+      {
+        "name": "digitalocean-marketplace-kubernetes",
+        "stars": 0,
+        "description": "This repository contains the source code and deployment scripts for Kubernetes-based applications listed in the DigitalOcean Marketplace.",
+        "html_url": "https://github.com/makeplane/digitalocean-marketplace-kubernetes"
+      },
+      {
+        "name": "chart-releaser-action",
+        "stars": 0,
+        "description": "A GitHub Action to turn a GitHub project into a self-hosted Helm chart repo, using helm/chart-releaser CLI tool",
+        "html_url": "https://github.com/makeplane/chart-releaser-action"
+      },
+      {
+        "name": "plane-claude-plugin",
+        "stars": 3,
+        "description": "",
+        "html_url": "https://github.com/makeplane/plane-claude-plugin"
+      },
+      {
+        "name": "commercial-deployments",
+        "stars": 3,
+        "description": "",
+        "html_url": "https://github.com/makeplane/commercial-deployments"
+      }
+    ]
+  },
+  "ToolJet": {
+    "org": "ToolJet",
+    "url": "https://github.com/ToolJet",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "HTML"
+    ],
+    "top_repos": [
+      {
+        "name": "tooljet-vscode",
+        "stars": 0,
+        "description": "ToolJet extension for VS Code, Cursor and Windsurf",
+        "html_url": "https://github.com/ToolJet/tooljet-vscode"
+      },
+      {
+        "name": "tooljet-mcp",
+        "stars": 31,
+        "description": "Build ToolJet apps end-to-end via governed MCP tools and an app-builder skill.",
+        "html_url": "https://github.com/ToolJet/tooljet-mcp"
+      },
+      {
+        "name": "ActionRail",
+        "stars": 38,
+        "description": "Open-source runtime action grounding framework for AI agents. Verify proposed actions against live systems of record before execution.",
+        "html_url": "https://github.com/ToolJet/ActionRail"
+      },
+      {
+        "name": "metric-analyzer",
+        "stars": 0,
+        "description": "htmls to analyze metric and logs",
+        "html_url": "https://github.com/ToolJet/metric-analyzer"
+      },
+      {
+        "name": "tooljet-embed-app",
+        "stars": 2,
+        "description": "",
+        "html_url": "https://github.com/ToolJet/tooljet-embed-app"
+      }
+    ]
+  },
+  "hoppscotch": {
+    "org": "hoppscotch",
+    "url": "https://github.com/hoppscotch",
+    "languages": [
+      "TypeScript",
+      "Go Template",
+      "Vue"
+    ],
+    "top_repos": [
+      {
+        "name": "hoppscotch-mcp-server",
+        "stars": 16,
+        "description": "The Hoppscotch MCP Server implements the Model Context Protocol (MCP) to connect AI agents and coding assistants including Claude Code, Cursor, VS Code Copilot, GitHub Copilot CLI, and Gemini CLI directly to your Hoppscotch workspaces, collections, specifications, and environments.",
+        "html_url": "https://github.com/hoppscotch/hoppscotch-mcp-server"
+      },
+      {
+        "name": "helm-charts",
+        "stars": 29,
+        "description": "Scalable Kubernetes Deployments for Hoppscotch",
+        "html_url": "https://github.com/hoppscotch/helm-charts"
+      },
+      {
+        "name": "agent-releases",
+        "stars": 3,
+        "description": "Repo to host the releases for the Hoppscotch Agent",
+        "html_url": "https://github.com/hoppscotch/agent-releases"
+      },
+      {
+        "name": "httpsnippet",
+        "stars": 5,
+        "description": "HTTP Request snippet generator for many languages & libraries",
+        "html_url": "https://github.com/hoppscotch/httpsnippet"
+      },
+      {
+        "name": "vue-sonner",
+        "stars": 4,
+        "description": "\ud83d\udd14 An opinionated toast component for Vue.",
+        "html_url": "https://github.com/hoppscotch/vue-sonner"
+      }
+    ]
+  },
+  "frappe": {
+    "org": "frappe",
+    "url": "https://github.com/frappe",
+    "languages": [
+      "Python",
+      "Rust"
+    ],
+    "top_repos": [
+      {
+        "name": "mailroom",
+        "stars": 1,
+        "description": "",
+        "html_url": "https://github.com/frappe/mailroom"
+      },
+      {
+        "name": "firecracker",
+        "stars": 0,
+        "description": "Secure and fast microVMs for serverless computing.",
+        "html_url": "https://github.com/frappe/firecracker"
+      },
+      {
+        "name": "cloudtoolkit",
+        "stars": 0,
+        "description": "Common utilities for frappe cloud",
+        "html_url": "https://github.com/frappe/cloudtoolkit"
+      },
+      {
+        "name": "builder-collections",
+        "stars": 0,
+        "description": "Content collections for Frappe Builder pages",
+        "html_url": "https://github.com/frappe/builder-collections"
+      },
+      {
+        "name": "beacon",
+        "stars": 0,
+        "description": "Incident manager, SLO control panel and status page for Frappe Cloud",
+        "html_url": "https://github.com/frappe/beacon"
+      }
+    ]
+  },
+  "last9": {
+    "org": "last9",
+    "url": "https://github.com/last9",
+    "languages": [
+      "HTML",
+      "Go",
+      "Swift",
+      "Python"
+    ],
+    "top_repos": [
+      {
+        "name": "pde-aws-cost-exporter-lambda",
+        "stars": 0,
+        "description": "Stop guessing what AWS costs. Ship cost metrics to Last9 in minutes - with api operations granularity",
+        "html_url": "https://github.com/last9/pde-aws-cost-exporter-lambda"
+      },
+      {
+        "name": "presentations",
+        "stars": 1,
+        "description": "",
+        "html_url": "https://github.com/last9/presentations"
+      },
+      {
+        "name": "last9-spinnaker-integration",
+        "stars": 1,
+        "description": "Bridge Spinnaker pipeline lifecycle events to Last9 change events",
+        "html_url": "https://github.com/last9/last9-spinnaker-integration"
+      },
+      {
+        "name": "last9-rum-ios",
+        "stars": 0,
+        "description": "",
+        "html_url": "https://github.com/last9/last9-rum-ios"
+      },
+      {
+        "name": "build-your-own-ai-sre",
+        "stars": 1,
+        "description": "A hands-on guide for building an AI SRE that investigates production with evidence instead of guesses.",
+        "html_url": "https://github.com/last9/build-your-own-ai-sre"
+      }
+    ]
+  },
+  "razorpay": {
+    "org": "razorpay",
+    "url": "https://github.com/razorpay",
+    "languages": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "top_repos": [
+      {
+        "name": "spark",
+        "stars": 0,
+        "description": "Apache Spark - A unified analytics engine for large-scale data processing",
+        "html_url": "https://github.com/razorpay/spark"
+      },
+      {
+        "name": "spark-operator",
+        "stars": 0,
+        "description": "Kubernetes operator for managing the lifecycle of Apache Spark applications on Kubernetes. ",
+        "html_url": "https://github.com/razorpay/spark-operator"
+      },
+      {
+        "name": "machinery",
+        "stars": 0,
+        "description": "Machinery is an asynchronous task queue/job queue based on distributed message passing.",
+        "html_url": "https://github.com/razorpay/machinery"
+      },
+      {
+        "name": "razorpay-cursor-plugins",
+        "stars": 0,
+        "description": "",
+        "html_url": "https://github.com/razorpay/razorpay-cursor-plugins"
+      },
+      {
+        "name": "slashdocs",
+        "stars": 430,
+        "description": "Give your agents the power to publish reviewable HTML documents. Self-hosted server + CLI + remote MCP; agents push, humans review with comments and versions.",
+        "html_url": "https://github.com/razorpay/slashdocs"
+      }
+    ]
+  },
+  "zerodha": {
+    "org": "zerodha",
+    "url": "https://github.com/zerodha",
+    "languages": [
+      "Rust",
+      "HTML",
+      "Go",
+      "Java"
+    ],
+    "top_repos": [
+      {
+        "name": "kite-cli",
+        "stars": 25,
+        "description": "The official command-line interface and terminal UI (TUI) for Zerodha Kite.",
+        "html_url": "https://github.com/zerodha/kite-cli"
+      },
+      {
+        "name": "fourthcross.tech",
+        "stars": 22,
+        "description": "fourthcross.tech static website",
+        "html_url": "https://github.com/zerodha/fourthcross.tech"
+      },
+      {
+        "name": "kite-mcp-server",
+        "stars": 340,
+        "description": "Zerodha Kite MCP server",
+        "html_url": "https://github.com/zerodha/kite-mcp-server"
+      },
+      {
+        "name": "jpdfsigner",
+        "stars": 72,
+        "description": "A HTTP server and a CLI for digitally signing PDFs.",
+        "html_url": "https://github.com/zerodha/jpdfsigner"
+      },
+      {
+        "name": "easyjson",
+        "stars": 4,
+        "description": "Fast JSON serializer for golang.",
+        "html_url": "https://github.com/zerodha/easyjson"
+      }
+    ]
+  },
+  "postmanlabs": {
+    "org": "postmanlabs",
+    "url": "https://github.com/postmanlabs",
+    "languages": [],
+    "top_repos": [
+      {
+        "name": "json-schema-validate-action",
+        "stars": 0,
+        "description": "GitHub Action which validates YAML/JSON files against a JSON schema",
+        "html_url": "https://github.com/postmanlabs/json-schema-validate-action"
+      },
+      {
+        "name": "posthog-github-action",
+        "stars": 0,
+        "description": "Capture CI/CD metrics in PostHog - workflow duration, success rates, and performance trends",
+        "html_url": "https://github.com/postmanlabs/posthog-github-action"
+      },
+      {
+        "name": "repository-dispatch",
+        "stars": 0,
+        "description": "A GitHub action to create a repository dispatch event",
+        "html_url": "https://github.com/postmanlabs/repository-dispatch"
+      },
+      {
+        "name": "enable-pull-request-automerge",
+        "stars": 0,
+        "description": "A GitHub action to enable auto-merge on a pull request",
+        "html_url": "https://github.com/postmanlabs/enable-pull-request-automerge"
+      },
+      {
+        "name": "install-poetry",
+        "stars": 0,
+        "description": "Github action for installing and configuring Poetry",
+        "html_url": "https://github.com/postmanlabs/install-poetry"
+      }
+    ]
+  },
+  "browserstack": {
+    "org": "browserstack",
+    "url": "https://github.com/browserstack",
+    "languages": [
+      "Dart",
+      "Go",
+      "JavaScript",
+      "Python"
+    ],
+    "top_repos": [
+      {
+        "name": "flutter-browserstack",
+        "stars": 0,
+        "description": "Sample repo for users to run tests with flutter and use TRA and A11Y on BStack",
+        "html_url": "https://github.com/browserstack/flutter-browserstack"
+      },
+      {
+        "name": "xk6-load-toolkit",
+        "stars": 0,
+        "description": "Config-driven k6 extensions for rate limiting, tag filtering and batched metric output.",
+        "html_url": "https://github.com/browserstack/xk6-load-toolkit"
+      },
+      {
+        "name": "lcnc-mobile-app-releases",
+        "stars": 0,
+        "description": "Publishing SMS OTP app builds for customers to download",
+        "html_url": "https://github.com/browserstack/lcnc-mobile-app-releases"
+      },
+      {
+        "name": "ai-tfa-plugins",
+        "stars": 0,
+        "description": "Test Failure Analysis Plugins",
+        "html_url": "https://github.com/browserstack/ai-tfa-plugins"
+      },
+      {
+        "name": "agent-skills",
+        "stars": 1,
+        "description": "Public repo hosting AI agent (onboarding) skills for Automate customers",
+        "html_url": "https://github.com/browserstack/agent-skills"
+      }
+    ]
+  },
+  "SetuHQ": {
+    "org": "SetuHQ",
+    "url": "https://github.com/SetuHQ",
+    "languages": [
+      "Python",
+      "TypeScript"
+    ],
+    "top_repos": [
+      {
+        "name": "charts-clickhouse",
+        "stars": 0,
+        "description": "Helm chart for deploying PostHog with ClickHouse on your K8s infrastructure",
+        "html_url": "https://github.com/SetuHQ/charts-clickhouse"
+      },
+      {
+        "name": "flask-log-request-id",
+        "stars": 0,
+        "description": "( For Flask v3 (>v0.11) ) Flask extension to track and log Request-ID headers produced by PaaS like Heroku and load balancers like Amazon ELB",
+        "html_url": "https://github.com/SetuHQ/flask-log-request-id"
+      },
+      {
+        "name": "superset",
+        "stars": 1,
+        "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+        "html_url": "https://github.com/SetuHQ/superset"
+      },
+      {
+        "name": "poc-encrypt-flask-reactjs",
+        "stars": 1,
+        "description": "An demo implementation of ECIES with flask and reactJS",
+        "html_url": "https://github.com/SetuHQ/poc-encrypt-flask-reactjs"
+      },
+      {
+        "name": "rahasya",
+        "stars": 1,
+        "description": "The project aims to simplify the usage of ECC curve (curve25519) with Diffie-Hellman Key exchange. The work is inline with the Account Aggregator Specification.",
+        "html_url": "https://github.com/SetuHQ/rahasya"
+      }
+    ]
+  },
+  "sarvamai": null,
+  "truefoundry": null,
+  "Portkey-AI": null,
+  "ComposioHQ": null,
+  "supertokens": null,
+  "smallcase": null,
+  "jupiter-money": null,
+  "sprinto": null,
+  "rocketlane": null,
+  "atomicwork": null,
+  "Facets-cloud": null,
+  "ultrahuman": null,
+  "pixxel-space": null,
+  "agnikul": null,
+  "atherenergy": null,
+  "qure-ai": null,
+  "cashfree": null,
+  "juspay": null,
+  "groww": null,
+  "CRED-CLUB": null,
+  "khatabook": null,
+  "epifi": null,
+  "hyperverge": null,
+  "bureau-id": null,
+  "murf-ai": null,
+  "devrev": null
+}

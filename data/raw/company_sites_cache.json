@@ -1,0 +1,395 @@
+{
+  "st_appsmith": {
+    "startup_id": "st_appsmith",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.appsmith.com/"
+    ],
+    "published_emails": [
+      "sales@appsmith.com"
+    ],
+    "meta_summary": "Stop grappling with data, scouring for the perfect React library, and coding everything from scratch. Build custom software 10X faster with Appsmith.",
+    "observed_at": "2026-12-05T13:48:54Z"
+  },
+  "st_hasura": {
+    "startup_id": "st_hasura",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://hasura.io/",
+      "https://hasura.io/contact"
+    ],
+    "published_emails": [],
+    "meta_summary": "Hasura delivers accurate, fast, and secure data access for AI and digital experiences. Trusted by data leaders and developers at Fortune 100 companies and high-growth AI and digital natives.",
+    "observed_at": "2026-12-05T13:48:56Z"
+  },
+  "st_chatwoot": {
+    "startup_id": "st_chatwoot",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.chatwoot.com/"
+    ],
+    "published_emails": [
+      "sarah@techcorp.com"
+    ],
+    "meta_summary": "AI-powered, open-source customer support for live chat, email, WhatsApp, and social. Self-host or use our cloud: an alternative to Intercom and Zendesk.",
+    "observed_at": "2026-12-05T13:49:00Z"
+  },
+  "st_signoz": {
+    "startup_id": "st_signoz",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://signoz.io/",
+      "https://signoz.io/contact"
+    ],
+    "published_emails": [
+      "hello@signoz.io"
+    ],
+    "meta_summary": "SigNoz Cloud is a one-stop observability tool built on top of OpenTelemetry. Get APM, logs, traces, metrics, exceptions, AI observability & alerts in a single tool.",
+    "observed_at": "2026-12-05T13:49:04Z"
+  },
+  "st_plane": {
+    "startup_id": "st_plane",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://plane.so/",
+      "https://plane.so/contact"
+    ],
+    "published_emails": [
+      "hello@plane.so",
+      "support@plane.so"
+    ],
+    "meta_summary": "Project management for teams and AI agents. Plan, track, and ship with Projects, Wiki, and AI. Available on cloud, self-hosted, and air-gapped.",
+    "observed_at": "2026-12-05T13:49:08Z"
+  },
+  "st_tooljet": {
+    "startup_id": "st_tooljet",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.tooljet.com/"
+    ],
+    "published_emails": [
+      "hello@tooljet.com",
+      "support@tooljet.com",
+      "u003ehello@tooljet.com",
+      "u003esupport@tooljet.com"
+    ],
+    "meta_summary": "ToolJet is the open-source, AI-native low-code platform for internal tools. Build with AI, Visual Builder or React Builder, on ToolJet Cloud or self-hosted.",
+    "observed_at": "2026-12-05T13:49:17Z"
+  },
+  "st_hoppscotch": {
+    "startup_id": "st_hoppscotch",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://hoppscotch.io/",
+      "https://hoppscotch.io/contact",
+      "https://hoppscotch.io/.well-known/security.txt"
+    ],
+    "published_emails": [],
+    "meta_summary": "Helps you create requests faster, saving precious time on development.",
+    "observed_at": "2026-12-05T13:49:19Z"
+  },
+  "st_frappe": {
+    "startup_id": "st_frappe",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://frappe.io/",
+      "https://frappe.io/contact",
+      "https://frappe.io/.well-known/security.txt"
+    ],
+    "published_emails": [
+      "security@frappe.io"
+    ],
+    "meta_summary": "We are a remote technology company committed to building excellent applications and services.",
+    "observed_at": "2026-12-05T13:49:23Z"
+  },
+  "st_last9": {
+    "startup_id": "st_last9",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://last9.io/",
+      "https://last9.io/contact"
+    ],
+    "published_emails": [
+      "support@last9.io"
+    ],
+    "meta_summary": "Investigate your full stack across applications, infrastructure, user experience, and AI workloads with metrics, logs, traces, and profiles in your cloud.",
+    "observed_at": "2026-12-05T13:49:26Z"
+  },
+  "st_razorpay": {
+    "startup_id": "st_razorpay",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://razorpay.com/",
+      "https://razorpay.com/contact"
+    ],
+    "published_emails": [
+      "30ed5fe42dcf432e8d986e3cb3a148cd@o515678.ingest.sentry.io"
+    ],
+    "meta_summary": "Online Payments India: Start Accepting Payments Instantly with Razorpay's Payment Suite, which Supports Netbanking, Credit Card & Debit Cards, UPI etc.",
+    "observed_at": "2026-12-05T13:49:29Z"
+  },
+  "st_zerodha": {
+    "startup_id": "st_zerodha",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://zerodha.com/",
+      "https://zerodha.com/contact"
+    ],
+    "published_emails": [],
+    "meta_summary": "Online stock brokerage platform for trading and investing in stocks, futures, options, commodities, currency, ETFs, mutual funds, and bonds.",
+    "observed_at": "2026-12-05T13:49:33Z"
+  },
+  "st_postman": {
+    "startup_id": "st_postman",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.postman.com/",
+      "https://www.postman.com/contact",
+      "https://www.postman.com/.well-known/security.txt"
+    ],
+    "published_emails": [
+      "info-jp@postman.com",
+      "info@postman.com",
+      "security@postman.com",
+      "u003einfo-jp@postman.com",
+      "u003einfo@postman.com"
+    ],
+    "meta_summary": "Go faster from development to production with higher accuracy and fewer tokens.",
+    "observed_at": "2026-12-05T13:49:39Z"
+  },
+  "st_browserstack": {
+    "startup_id": "st_browserstack",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.browserstack.com/",
+      "https://www.browserstack.com/contact"
+    ],
+    "published_emails": [
+      "eb4986abdfbf7f341cf495705c788dc3@o70254.ingest.us.sentry.io",
+      "name@company.com",
+      "name@domain.com",
+      "press@browserstack.com",
+      "support@browserstack.com"
+    ],
+    "meta_summary": "Instant access to 3500+ browsers and real iOS and Android devices for cross browser testing. Ship apps and websites that work for everyone, every time. Get Free Trial.",
+    "observed_at": "2026-12-05T13:49:43Z"
+  },
+  "st_setu": {
+    "startup_id": "st_setu",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://setu.co/"
+    ],
+    "published_emails": [],
+    "meta_summary": "Identity verification, onboarding, Account Aggregator, UPI collections and Bharat Connect APIs\u00e2\u0080\u0094the infrastructure behind India\u00e2\u0080\u0099s digital economy.",
+    "observed_at": "2026-12-05T13:49:48Z"
+  },
+  "st_sarvam": {
+    "startup_id": "st_sarvam",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.sarvam.ai/",
+      "https://www.sarvam.ai/contact"
+    ],
+    "published_emails": [
+      "arjun@company.com"
+    ],
+    "meta_summary": "Sarvam is India's full-stack sovereign AI platform, with speech-to-text, text-to-speech, translation, and conversational agents across 22 Indian languages. Start free.",
+    "observed_at": "2026-12-05T13:49:50Z"
+  },
+  "st_truefoundry": {
+    "startup_id": "st_truefoundry",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.truefoundry.com/",
+      "https://www.truefoundry.com/contact",
+      "https://www.truefoundry.com/.well-known/security.txt"
+    ],
+    "published_emails": [
+      "jane.doe@acme.com",
+      "security@truefoundry.com"
+    ],
+    "meta_summary": "Deploy, secure, and scale LLMs and AI agents with TrueFoundry's enterprise AI Gateway and MCP Gateway. Rate limiting, observability, and compliance built in.",
+    "observed_at": "2026-12-05T13:54:26Z"
+  },
+  "st_portkey": {
+    "startup_id": "st_portkey",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://portkey.ai/"
+    ],
+    "published_emails": [],
+    "meta_summary": "Democratize and productionize Gen AI across your entire org with Portkey's suite of AI gateway, observability, guardrails, and prompt management modules.",
+    "observed_at": "2026-12-05T13:54:27Z"
+  },
+  "st_composio": {
+    "startup_id": "st_composio",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://composio.dev/",
+      "https://composio.dev/contact",
+      "https://composio.dev/.well-known/security.txt"
+    ],
+    "published_emails": [
+      "billing@acme-pay.co",
+      "dana@northwind.com",
+      "sales@acme.com",
+      "security@composio.dev",
+      "support@acme.com"
+    ],
+    "meta_summary": "Put the AI you already use to work across 2,000+ apps. Composio gives it the tools to find information, update your apps and finish the job, with you in control.",
+    "observed_at": "2026-12-05T13:54:29Z"
+  },
+  "st_supertokens": {
+    "startup_id": "st_supertokens",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://supertokens.com/"
+    ],
+    "published_emails": [
+      "support@supertokens.com"
+    ],
+    "meta_summary": "Open Source User Authentication. Build fast, maintain control, with reasonable pricing.",
+    "observed_at": "2026-12-05T13:54:35Z"
+  },
+  "st_smallcase": {
+    "startup_id": "st_smallcase",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.smallcase.com/"
+    ],
+    "published_emails": [
+      "support@smallcase.com"
+    ],
+    "meta_summary": "Invest in model portfolios of Indian & US stocks & ETFs, and mutual funds. Managed by SEBI-registered experts.",
+    "observed_at": "2026-12-05T13:54:37Z"
+  },
+  "st_jupiter": {
+    "startup_id": "st_jupiter",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://jupiter.money/",
+      "https://jupiter.money/contact"
+    ],
+    "published_emails": [
+      "community@jupiter.money",
+      "contact@jupiter.money",
+      "edge-csb-support@jupiter.money",
+      "support@jupiter.money"
+    ],
+    "meta_summary": "Pay, track, save, and invest from 1-app. Open Savings Account in 3-mins. Get Instant Cash up to Rs. 5,00,000.",
+    "observed_at": "2026-12-05T13:54:39Z"
+  },
+  "st_sprinto": {
+    "startup_id": "st_sprinto",
+    "robots_status": "robots_http_403",
+    "checked_urls": [],
+    "published_emails": [],
+    "meta_summary": "",
+    "observed_at": "2026-12-05T13:54:39Z"
+  },
+  "st_rocketlane": {
+    "startup_id": "st_rocketlane",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.rocketlane.com/"
+    ],
+    "published_emails": [
+      "care@rocketlane.com"
+    ],
+    "meta_summary": "Unlock radical efficiency with Rocketlane\u2019s Agentic PSA. Automate work, optimize resourcing, and accelerate time-to-value with AI-powered efficiency.",
+    "observed_at": "2026-12-05T13:54:43Z"
+  },
+  "st_atomicwork": {
+    "startup_id": "st_atomicwork",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.atomicwork.com/",
+      "https://www.atomicwork.com/contact"
+    ],
+    "published_emails": [],
+    "meta_summary": "Atomicwork is the AI Workforce platform for IT \u2014 agentic ITSM & ESM that lets enterprises deploy, govern, and scale AI Coworkers alongside their people.",
+    "observed_at": "2026-12-05T13:54:48Z"
+  },
+  "st_facets": {
+    "startup_id": "st_facets",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.facets.cloud/",
+      "https://www.facets.cloud/contact"
+    ],
+    "published_emails": [
+      "info@facets.cloud",
+      "support@facets.cloud",
+      "your@email.com"
+    ],
+    "meta_summary": "AI writes code fast, but every change still waits on a pipeline or a person. Facets lets AI agents ship to production themselves, changing only what you allow.",
+    "observed_at": "2026-12-05T13:54:50Z"
+  },
+  "st_ultrahuman": {
+    "startup_id": "st_ultrahuman",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.ultrahuman.com/",
+      "https://www.ultrahuman.com/.well-known/security.txt"
+    ],
+    "published_emails": [
+      "security@ultrahuman.com",
+      "support@ultrahuman.com"
+    ],
+    "meta_summary": "Ultrahuman is a connected ecosystem for peak health and performance. Track sleep, recovery, metabolism, cycle, ovulation, blood work, and home health with precision.",
+    "observed_at": "2026-12-05T13:54:53Z"
+  },
+  "st_pixxel": {
+    "startup_id": "st_pixxel",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.pixxel.space/",
+      "https://www.pixxel.space/contact"
+    ],
+    "published_emails": [],
+    "meta_summary": "Pixxel is a planetary infrastructure company combining advanced Earth observation, space systems, and intelligent software to better understand Earth.",
+    "observed_at": "2026-12-05T13:54:57Z"
+  },
+  "st_agnikul": {
+    "startup_id": "st_agnikul",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://agnikul.in/",
+      "https://agnikul.in/contact"
+    ],
+    "published_emails": [
+      "20humancapital@agnikul.in",
+      "20payloadpeople@agnikul.in",
+      "20vendor_relations@agnikul.in",
+      "curious@agnikul.in",
+      "humancapital@agnikul.in"
+    ],
+    "meta_summary": "Agnikul Cosmos designs and manufactures orbital-class launch vehicles powered by 3D-printed engines. From custom payloads to affordable private launches, we make space access simple, scalable, and mission-focused.",
+    "observed_at": "2026-12-05T13:55:00Z"
+  },
+  "st_skyroot": {
+    "startup_id": "st_skyroot",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://skyroot.in/",
+      "https://skyroot.in/contact"
+    ],
+    "published_emails": [],
+    "meta_summary": "India's leading private space company offering on-demand satellite launches with Vikram-I and Vikram-II rockets. Fast, flexible, and cost-effective access to orbit.",
+    "observed_at": "2026-12-05T13:55:04Z"
+  },
+  "st_ather": {
+    "startup_id": "st_ather",
+    "robots_status": "allowed",
+    "checked_urls": [
+      "https://www.atherenergy.com/",
+      "https://www.atherenergy.com/contact"
+    ],
+    "published_emails": [
+      "customercare@atherenergy.com"
+    ],
+    "meta_summary": "Discover Ather EV scooters \u2013 the best electric scooter in India. Check performance, smart features, range, price, charging and book your electric scooter online.",
+    "observed_at": "2026-12-05T13:55:05Z"
+  }
+}

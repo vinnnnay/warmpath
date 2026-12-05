@@ -1,0 +1,3455 @@
+[
+  {
+    "id": "st_appsmith",
+    "name": "Appsmith",
+    "url": "https://www.appsmith.com",
+    "domain": "appsmith.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "devtools",
+      "open-source",
+      "low-code",
+      "saas"
+    ],
+    "stage": "Series B",
+    "founded_year": 2019,
+    "what_they_do": "Open-source internal tool builder for engineering teams to connect databases and APIs into admin panels.",
+    "tech_signals": [
+      "TypeScript",
+      "React",
+      "Java",
+      "Spring Boot",
+      "Docker"
+    ],
+    "hiring_signal": "Active OSS contributor community and Bengaluru engineering team",
+    "github_org": "appsmithorg",
+    "pick_reason": "Deep open-source engineering culture with 30k+ GitHub stars and strong full-stack TypeScript/Java architecture.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.appsmith.com",
+      "hand_curated_shortlist",
+      "https://github.com/appsmithorg"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "sales@appsmith.com"
+    ]
+  },
+  {
+    "id": "st_hasura",
+    "name": "Hasura",
+    "url": "https://hasura.io",
+    "domain": "hasura.io",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "devtools",
+      "graphql",
+      "data",
+      "open-source"
+    ],
+    "stage": "Series C",
+    "founded_year": 2017,
+    "what_they_do": "Instant GraphQL and data access APIs over Postgres and federated enterprise data sources.",
+    "tech_signals": [
+      "Haskell",
+      "Rust",
+      "TypeScript",
+      "PostgreSQL",
+      "GraphQL",
+      "JavaScript",
+      "Python"
+    ],
+    "hiring_signal": "Hiring systems and developer experience engineers",
+    "github_org": "hasura",
+    "pick_reason": "Rare Indian systems-programming DNA (Haskell/Rust) with massive global developer adoption.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://hasura.io",
+      "hand_curated_shortlist",
+      "https://github.com/hasura"
+    ],
+    "robots_status": "allowed",
+    "published_emails": []
+  },
+  {
+    "id": "st_chatwoot",
+    "name": "Chatwoot",
+    "url": "https://www.chatwoot.com",
+    "domain": "chatwoot.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "saas",
+      "open-source",
+      "customer-support",
+      "devtools"
+    ],
+    "stage": "Seed",
+    "founded_year": 2019,
+    "what_they_do": "Open-source omnichannel customer engagement suite and alternative to Intercom and Zendesk.",
+    "tech_signals": [
+      "Ruby on Rails",
+      "Vue.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "Ruby",
+      "JavaScript",
+      "Python",
+      "Go"
+    ],
+    "hiring_signal": "Small high-ownership product engineering team",
+    "github_org": "chatwoot",
+    "pick_reason": "YC-backed lean team shipping a widely used open-source customer support platform out of Kerala/Bengaluru.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.chatwoot.com",
+      "hand_curated_shortlist",
+      "https://github.com/chatwoot"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "sarah@techcorp.com"
+    ]
+  },
+  {
+    "id": "st_signoz",
+    "name": "SigNoz",
+    "url": "https://signoz.io",
+    "domain": "signoz.io",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "devtools",
+      "observability",
+      "open-source",
+      "infra"
+    ],
+    "stage": "Series A",
+    "founded_year": 2021,
+    "what_they_do": "OpenTelemetry-native open-source observability platform for logs, metrics, and distributed traces.",
+    "tech_signals": [
+      "Go",
+      "TypeScript",
+      "React",
+      "ClickHouse",
+      "OpenTelemetry",
+      "HTML",
+      "JavaScript",
+      "Jinja"
+    ],
+    "hiring_signal": "Active YC-backed team hiring backend and frontend engineers",
+    "github_org": "SigNoz",
+    "pick_reason": "Building a modern Datadog alternative on ClickHouse + OpenTelemetry with transparent engineering docs.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 5
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://signoz.io",
+      "hand_curated_shortlist",
+      "https://github.com/SigNoz"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "hello@signoz.io"
+    ]
+  },
+  {
+    "id": "st_plane",
+    "name": "Plane",
+    "url": "https://plane.so",
+    "domain": "plane.so",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "devtools",
+      "productivity",
+      "open-source",
+      "saas"
+    ],
+    "stage": "Seed",
+    "founded_year": 2022,
+    "what_they_do": "Open-source project management and issue tracking tool built as a modern Jira and Linear alternative.",
+    "tech_signals": [
+      "TypeScript",
+      "Next.js",
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Shell",
+      "HCL"
+    ],
+    "hiring_signal": "Fast-growing OSS team hiring across frontend and Python backend",
+    "github_org": "makeplane",
+    "pick_reason": "Sharp product craft and Next.js + Django stack with rapid open-source momentum.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://plane.so",
+      "hand_curated_shortlist",
+      "https://github.com/makeplane"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "hello@plane.so",
+      "support@plane.so"
+    ]
+  },
+  {
+    "id": "st_tooljet",
+    "name": "ToolJet",
+    "url": "https://www.tooljet.com",
+    "domain": "tooljet.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "devtools",
+      "low-code",
+      "open-source",
+      "ai"
+    ],
+    "stage": "Seed",
+    "founded_year": 2021,
+    "what_they_do": "Open-source low-code framework for building and deploying internal business applications.",
+    "tech_signals": [
+      "TypeScript",
+      "React",
+      "NestJS",
+      "PostgreSQL",
+      "Docker",
+      "JavaScript",
+      "Python",
+      "HTML"
+    ],
+    "hiring_signal": "Hiring TypeScript full-stack engineers",
+    "github_org": "ToolJet",
+    "pick_reason": "Clean full-stack TypeScript/NestJS/React codebase with great surface area for an intern.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.tooljet.com",
+      "hand_curated_shortlist",
+      "https://github.com/ToolJet"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "hello@tooljet.com",
+      "support@tooljet.com",
+      "u003ehello@tooljet.com",
+      "u003esupport@tooljet.com"
+    ]
+  },
+  {
+    "id": "st_hoppscotch",
+    "name": "Hoppscotch",
+    "url": "https://hoppscotch.io",
+    "domain": "hoppscotch.io",
+    "city": "Kochi",
+    "domain_tags": [
+      "devtools",
+      "open-source",
+      "api"
+    ],
+    "stage": "Seed",
+    "founded_year": 2020,
+    "what_they_do": "Open-source, lightweight web-first API development ecosystem and testing client.",
+    "tech_signals": [
+      "TypeScript",
+      "Vue.js",
+      "Rust",
+      "NestJS",
+      "PWA",
+      "Go Template",
+      "Vue"
+    ],
+    "hiring_signal": "Lean OSS core team",
+    "github_org": "hoppscotch",
+    "pick_reason": "65k+ GitHub stars, crisp browser-first UX, and born out of Kochi with global developer love.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://hoppscotch.io",
+      "hand_curated_shortlist",
+      "https://github.com/hoppscotch"
+    ],
+    "robots_status": "allowed",
+    "published_emails": []
+  },
+  {
+    "id": "st_frappe",
+    "name": "Frappe",
+    "url": "https://frappe.io",
+    "domain": "frappe.io",
+    "city": "Mumbai",
+    "domain_tags": [
+      "open-source",
+      "erp",
+      "saas",
+      "devtools"
+    ],
+    "stage": "Bootstrapped",
+    "founded_year": 2008,
+    "what_they_do": "Full-stack open-source web framework in Python/JS powering ERPNext and business apps.",
+    "tech_signals": [
+      "Python",
+      "JavaScript",
+      "Vue.js",
+      "MariaDB",
+      "Redis",
+      "Rust"
+    ],
+    "hiring_signal": "Bootstrapped profitable engineering team hiring product builders",
+    "github_org": "frappe",
+    "pick_reason": "Profitable, radically transparent Indian open-source company with huge real-world adoption.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 29,
+    "love_score": 0.967,
+    "sources": [
+      "https://frappe.io",
+      "hand_curated_shortlist",
+      "https://github.com/frappe"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "security@frappe.io"
+    ]
+  },
+  {
+    "id": "st_last9",
+    "name": "Last9",
+    "url": "https://last9.io",
+    "domain": "last9.io",
+    "city": "Pune",
+    "domain_tags": [
+      "devtools",
+      "observability",
+      "infra",
+      "sre"
+    ],
+    "stage": "Series A",
+    "founded_year": 2020,
+    "what_they_do": "High-cardinality telemetry data warehouse and reliability platform for high-scale engineering teams.",
+    "tech_signals": [
+      "Go",
+      "Rust",
+      "ClickHouse",
+      "Prometheus",
+      "Kubernetes",
+      "HTML",
+      "Swift",
+      "Python"
+    ],
+    "hiring_signal": "Hiring systems and infrastructure engineers in Pune/Bengaluru",
+    "github_org": "last9",
+    "pick_reason": "Deep distributed-systems craft from veterans of high-scale Indian consumer tech.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://last9.io",
+      "hand_curated_shortlist",
+      "https://github.com/last9"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "support@last9.io"
+    ]
+  },
+  {
+    "id": "st_razorpay",
+    "name": "Razorpay",
+    "url": "https://razorpay.com",
+    "domain": "razorpay.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "payments",
+      "infra",
+      "b2b"
+    ],
+    "stage": "Growth",
+    "founded_year": 2014,
+    "what_they_do": "Full-stack payments, banking, and payroll infrastructure for Indian businesses.",
+    "tech_signals": [
+      "Go",
+      "PHP",
+      "TypeScript",
+      "React",
+      "Kubernetes",
+      "JavaScript"
+    ],
+    "hiring_signal": "Strong engineering blog and campus/intern programs",
+    "github_org": "razorpay",
+    "pick_reason": "Gold-standard Indian fintech engineering org with deep developer-first DNA.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://razorpay.com",
+      "hand_curated_shortlist",
+      "https://github.com/razorpay"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "30ed5fe42dcf432e8d986e3cb3a148cd@o515678.ingest.sentry.io"
+    ]
+  },
+  {
+    "id": "st_zerodha",
+    "name": "Zerodha",
+    "url": "https://zerodha.com",
+    "domain": "zerodha.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "investing",
+      "infra",
+      "open-source"
+    ],
+    "stage": "Bootstrapped",
+    "founded_year": 2010,
+    "what_they_do": "India's largest retail stockbroker and financial services platform built on a lean FOSS-first stack.",
+    "tech_signals": [
+      "Go",
+      "Python",
+      "PostgreSQL",
+      "Vue.js",
+      "Redis",
+      "Rust",
+      "HTML",
+      "Java"
+    ],
+    "hiring_signal": "Famous 35-person tech team with active FOSS blog",
+    "github_org": "zerodha",
+    "pick_reason": "Unmatched engineering leverage in India (zerodha.tech blog, Go/Postgres craft, FOSS grants).",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 29,
+    "love_score": 0.967,
+    "sources": [
+      "https://zerodha.com",
+      "hand_curated_shortlist",
+      "https://github.com/zerodha"
+    ],
+    "robots_status": "allowed",
+    "published_emails": []
+  },
+  {
+    "id": "st_postman",
+    "name": "Postman",
+    "url": "https://www.postman.com",
+    "domain": "postman.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "devtools",
+      "api",
+      "saas"
+    ],
+    "stage": "Growth",
+    "founded_year": 2014,
+    "what_they_do": "API platform for building, testing, documenting, and collaborating on APIs.",
+    "tech_signals": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "Electron",
+      "React"
+    ],
+    "hiring_signal": "Active Bengaluru engineering & developer relations teams",
+    "github_org": "postmanlabs",
+    "pick_reason": "Iconic Bengaluru-born global devtools company with strong open-source API tooling.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://www.postman.com",
+      "hand_curated_shortlist",
+      "https://github.com/postmanlabs"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "info-jp@postman.com",
+      "info@postman.com",
+      "security@postman.com",
+      "u003einfo-jp@postman.com",
+      "u003einfo@postman.com"
+    ]
+  },
+  {
+    "id": "st_browserstack",
+    "name": "BrowserStack",
+    "url": "https://www.browserstack.com",
+    "domain": "browserstack.com",
+    "city": "Mumbai",
+    "domain_tags": [
+      "devtools",
+      "testing",
+      "cloud"
+    ],
+    "stage": "Growth",
+    "founded_year": 2011,
+    "what_they_do": "Cloud web and mobile testing infrastructure across thousands of real devices and browsers.",
+    "tech_signals": [
+      "Ruby",
+      "Node.js",
+      "Go",
+      "Python",
+      "Kubernetes",
+      "Dart",
+      "JavaScript"
+    ],
+    "hiring_signal": "Hiring Mumbai/Bengaluru infra and product engineers",
+    "github_org": "browserstack",
+    "pick_reason": "Bootstrapped-to-scale Mumbai devtools powerhouse solving real device-lab infrastructure.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.browserstack.com",
+      "hand_curated_shortlist",
+      "https://github.com/browserstack"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "eb4986abdfbf7f341cf495705c788dc3@o70254.ingest.us.sentry.io",
+      "name@company.com",
+      "name@domain.com",
+      "press@browserstack.com",
+      "support@browserstack.com"
+    ]
+  },
+  {
+    "id": "st_setu",
+    "name": "Setu",
+    "url": "https://setu.co",
+    "domain": "setu.co",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "api",
+      "infra",
+      "india-stack"
+    ],
+    "stage": "Growth",
+    "founded_year": 2018,
+    "what_they_do": "API infrastructure for Account Aggregator, UPI, BBPS, and embedded Indian fintech.",
+    "tech_signals": [
+      "Go",
+      "Python",
+      "TypeScript",
+      "PostgreSQL",
+      "Kubernetes"
+    ],
+    "hiring_signal": "Strong API docs culture and engineering team",
+    "github_org": "SetuHQ",
+    "pick_reason": "Cleanest India-Stack developer APIs and sandbox ergonomics.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://setu.co",
+      "hand_curated_shortlist",
+      "https://github.com/SetuHQ"
+    ],
+    "robots_status": "allowed",
+    "published_emails": []
+  },
+  {
+    "id": "st_sarvam",
+    "name": "Sarvam AI",
+    "url": "https://www.sarvam.ai",
+    "domain": "sarvam.ai",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "llm",
+      "voice",
+      "india-ai"
+    ],
+    "stage": "Series A",
+    "founded_year": 2023,
+    "what_they_do": "Full-stack sovereign AI platform building Indic voice, speech, and LLM models for enterprises.",
+    "tech_signals": [
+      "Python",
+      "PyTorch",
+      "CUDA",
+      "TypeScript",
+      "FastAPI"
+    ],
+    "hiring_signal": "Actively hiring ML systems and full-stack AI engineers",
+    "github_org": "sarvamai",
+    "pick_reason": "Leading Indic AI research & product company with strong IITM AI4Bharat roots.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 5
+    },
+    "rubric_total": 29,
+    "love_score": 0.967,
+    "sources": [
+      "https://www.sarvam.ai",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "arjun@company.com"
+    ]
+  },
+  {
+    "id": "st_truefoundry",
+    "name": "TrueFoundry",
+    "url": "https://www.truefoundry.com",
+    "domain": "truefoundry.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "mlops",
+      "devtools",
+      "infra"
+    ],
+    "stage": "Series A",
+    "founded_year": 2021,
+    "what_they_do": "Enterprise AI gateway and Kubernetes-native ML deployment platform for LLM and ML workloads.",
+    "tech_signals": [
+      "Python",
+      "Go",
+      "TypeScript",
+      "Kubernetes",
+      "FastAPI"
+    ],
+    "hiring_signal": "Hiring MLOps and backend engineers",
+    "github_org": "truefoundry",
+    "pick_reason": "Strong technical founders solving real LLM inference/deployment bottlenecks.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 5,
+      "runway": 5
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://www.truefoundry.com",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "jane.doe@acme.com",
+      "security@truefoundry.com"
+    ]
+  },
+  {
+    "id": "st_portkey",
+    "name": "Portkey",
+    "url": "https://portkey.ai",
+    "domain": "portkey.ai",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "devtools",
+      "llm-ops",
+      "open-source"
+    ],
+    "stage": "Seed",
+    "founded_year": 2023,
+    "what_they_do": "Open-source AI gateway, observability, prompt management, and guardrails for production LLM apps.",
+    "tech_signals": [
+      "TypeScript",
+      "Python",
+      "Cloudflare Workers",
+      "Next.js"
+    ],
+    "hiring_signal": "Fast-shipping small engineering team",
+    "github_org": "Portkey-AI",
+    "pick_reason": "Popular open-source AI gateway with super clean TypeScript edge engineering.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://portkey.ai",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": []
+  },
+  {
+    "id": "st_composio",
+    "name": "Composio",
+    "url": "https://composio.dev",
+    "domain": "composio.dev",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "devtools",
+      "agents",
+      "open-source"
+    ],
+    "stage": "Seed",
+    "founded_year": 2024,
+    "what_they_do": "Tool-calling and integration platform enabling AI agents to authenticate and act across 250+ apps.",
+    "tech_signals": [
+      "Python",
+      "TypeScript",
+      "FastAPI",
+      "Next.js",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "High-velocity YC/Elevation backed team hiring builders",
+    "github_org": "ComposioHQ",
+    "pick_reason": "Sharp focus on agent tool integration with rapid open-source adoption.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 5
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://composio.dev",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "billing@acme-pay.co",
+      "dana@northwind.com",
+      "sales@acme.com",
+      "security@composio.dev",
+      "support@acme.com"
+    ]
+  },
+  {
+    "id": "st_supertokens",
+    "name": "SuperTokens",
+    "url": "https://supertokens.com",
+    "domain": "supertokens.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "devtools",
+      "security",
+      "auth",
+      "open-source"
+    ],
+    "stage": "Seed",
+    "founded_year": 2019,
+    "what_they_do": "Open-source user authentication and session management alternative to Auth0 and Cognito.",
+    "tech_signals": [
+      "TypeScript",
+      "Java",
+      "Go",
+      "Python",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "YC-backed OSS team with strong engineering docs",
+    "github_org": "supertokens",
+    "pick_reason": "Deep technical focus on auth security and clean SDK ergonomics across languages.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://supertokens.com",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "support@supertokens.com"
+    ]
+  },
+  {
+    "id": "st_smallcase",
+    "name": "smallcase",
+    "url": "https://www.smallcase.com",
+    "domain": "smallcase.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "investing",
+      "consumer",
+      "b2b2c"
+    ],
+    "stage": "Series C",
+    "founded_year": 2015,
+    "what_they_do": "Model portfolio investing platform and brokerage infrastructure used across Indian wealth managers.",
+    "tech_signals": [
+      "TypeScript",
+      "Node.js",
+      "React",
+      "Go",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Strong product design and full-stack engineering culture",
+    "github_org": "smallcase",
+    "pick_reason": "Rare blend of crisp consumer fintech UX and deep brokerage APIs.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://www.smallcase.com",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "support@smallcase.com"
+    ]
+  },
+  {
+    "id": "st_jupiter",
+    "name": "Jupiter",
+    "url": "https://jupiter.money",
+    "domain": "jupiter.money",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "banking",
+      "consumer"
+    ],
+    "stage": "Series C",
+    "founded_year": 2019,
+    "what_they_do": "Digital banking and personal finance app designed for salaried Indians.",
+    "tech_signals": [
+      "Go",
+      "Kotlin",
+      "TypeScript",
+      "React Native",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Active product and backend teams",
+    "github_org": "jupiter-money",
+    "pick_reason": "High craft in consumer financial UX and Indian banking rails.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://jupiter.money",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "community@jupiter.money",
+      "contact@jupiter.money",
+      "edge-csb-support@jupiter.money",
+      "support@jupiter.money"
+    ]
+  },
+  {
+    "id": "st_sprinto",
+    "name": "Sprinto",
+    "url": "https://sprinto.com",
+    "domain": "sprinto.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "security",
+      "compliance",
+      "saas",
+      "b2b"
+    ],
+    "stage": "Series B",
+    "founded_year": 2020,
+    "what_they_do": "Automated security compliance platform (SOC 2, ISO 27001, GDPR) for cloud-first companies.",
+    "tech_signals": [
+      "TypeScript",
+      "Node.js",
+      "React",
+      "GraphQL",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Growing SaaS engineering team in Bengaluru",
+    "github_org": "sprinto",
+    "pick_reason": "Fast-scaling Indian SaaS with deep cloud integration challenges.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://sprinto.com",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "robots_http_403",
+    "published_emails": []
+  },
+  {
+    "id": "st_rocketlane",
+    "name": "Rocketlane",
+    "url": "https://www.rocketlane.com",
+    "domain": "rocketlane.com",
+    "city": "Chennai",
+    "domain_tags": [
+      "saas",
+      "b2b",
+      "workflow"
+    ],
+    "stage": "Series B",
+    "founded_year": 2020,
+    "what_they_do": "Purpose-built customer onboarding and professional services automation platform.",
+    "tech_signals": [
+      "TypeScript",
+      "React",
+      "Java",
+      "PostgreSQL",
+      "AWS"
+    ],
+    "hiring_signal": "Active Chennai SaaS engineering team",
+    "github_org": "rocketlane",
+    "pick_reason": "Repeat founders with signature Chennai SaaS product craft and customer obsession.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.rocketlane.com",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "care@rocketlane.com"
+    ]
+  },
+  {
+    "id": "st_atomicwork",
+    "name": "Atomicwork",
+    "url": "https://www.atomicwork.com",
+    "domain": "atomicwork.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "saas",
+      "enterprise",
+      "it-ops"
+    ],
+    "stage": "Series A",
+    "founded_year": 2022,
+    "what_they_do": "Modern AI-native IT service management and employee support platform inside Slack and Teams.",
+    "tech_signals": [
+      "TypeScript",
+      "Python",
+      "React",
+      "Go",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Experienced Chennai/Bengaluru SaaS builders hiring engineers",
+    "github_org": "atomicwork",
+    "pick_reason": "Veteran Freshworks/Storm8 founders building modern enterprise workflow software.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.atomicwork.com",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": []
+  },
+  {
+    "id": "st_facets",
+    "name": "Facets.cloud",
+    "url": "https://www.facets.cloud",
+    "domain": "facets.cloud",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "devtools",
+      "cloud",
+      "infra",
+      "platform-engineering"
+    ],
+    "stage": "Seed",
+    "founded_year": 2021,
+    "what_they_do": "Self-serve cloud infrastructure automation platform generating production Terraform and Kubernetes setups.",
+    "tech_signals": [
+      "Java",
+      "Terraform",
+      "Kubernetes",
+      "TypeScript",
+      "React"
+    ],
+    "hiring_signal": "Hiring infra and backend engineers",
+    "github_org": "Facets-cloud",
+    "pick_reason": "Solved their own infra pain at Capillary and turned it into a clean platform-engineering product.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.facets.cloud",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "info@facets.cloud",
+      "support@facets.cloud",
+      "your@email.com"
+    ]
+  },
+  {
+    "id": "st_ultrahuman",
+    "name": "Ultrahuman",
+    "url": "https://www.ultrahuman.com",
+    "domain": "ultrahuman.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "healthtech",
+      "hardware",
+      "consumer",
+      "ai"
+    ],
+    "stage": "Series B",
+    "founded_year": 2019,
+    "what_they_do": "Metabolic health and smart wearable ring platform built and engineered out of India.",
+    "tech_signals": [
+      "Swift",
+      "Kotlin",
+      "Python",
+      "TypeScript",
+      "Embedded C"
+    ],
+    "hiring_signal": "Hiring mobile, firmware, and data engineers",
+    "github_org": "ultrahuman",
+    "pick_reason": "Rare Indian consumer hardware+software company winning globally with Ring AIR.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.ultrahuman.com",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "security@ultrahuman.com",
+      "support@ultrahuman.com"
+    ]
+  },
+  {
+    "id": "st_pixxel",
+    "name": "Pixxel",
+    "url": "https://www.pixxel.space",
+    "domain": "pixxel.space",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "deeptech",
+      "space",
+      "climate",
+      "ai"
+    ],
+    "stage": "Series B",
+    "founded_year": 2019,
+    "what_they_do": "Hyperspectral earth-imaging satellite constellation and planetary analytics platform.",
+    "tech_signals": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "GDAL",
+      "Rust"
+    ],
+    "hiring_signal": "Hiring geospatial ML and flight software engineers",
+    "github_org": "pixxel-space",
+    "pick_reason": "Ambitious Indian deeptech building hyperspectral satellites and earth analytics.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 5
+    },
+    "rubric_total": 29,
+    "love_score": 0.967,
+    "sources": [
+      "https://www.pixxel.space",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": []
+  },
+  {
+    "id": "st_agnikul",
+    "name": "Agnikul Cosmos",
+    "url": "https://agnikul.in",
+    "domain": "agnikul.in",
+    "city": "Chennai",
+    "domain_tags": [
+      "deeptech",
+      "space",
+      "hardware"
+    ],
+    "stage": "Series B",
+    "founded_year": 2017,
+    "what_they_do": "3D-printed orbital launch vehicles and mobile launchpad systems incubated at IIT Madras.",
+    "tech_signals": [
+      "C++",
+      "Python",
+      "Embedded",
+      "CAD",
+      "Simulation"
+    ],
+    "hiring_signal": "Hiring embedded, telemetry, and propulsion software engineers",
+    "github_org": "agnikul",
+    "pick_reason": "First Indian private rocket launch from a private launchpad; extraordinary deeptech grit.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://agnikul.in",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "20humancapital@agnikul.in",
+      "20payloadpeople@agnikul.in",
+      "20vendor_relations@agnikul.in",
+      "curious@agnikul.in",
+      "humancapital@agnikul.in"
+    ]
+  },
+  {
+    "id": "st_skyroot",
+    "name": "Skyroot Aerospace",
+    "url": "https://skyroot.in",
+    "domain": "skyroot.in",
+    "city": "Hyderabad",
+    "domain_tags": [
+      "deeptech",
+      "space",
+      "hardware"
+    ],
+    "stage": "Series B",
+    "founded_year": 2018,
+    "what_they_do": "Private space launch vehicles (Vikram series) engineered in Hyderabad by former ISRO scientists.",
+    "tech_signals": [
+      "C++",
+      "Python",
+      "Simulink",
+      "Embedded"
+    ],
+    "hiring_signal": "Hiring avionics and flight-software engineers",
+    "github_org": "",
+    "pick_reason": "First private Indian company to launch a rocket into space (Vikram-S).",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 29,
+    "love_score": 0.967,
+    "sources": [
+      "https://skyroot.in",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": []
+  },
+  {
+    "id": "st_ather",
+    "name": "Ather Energy",
+    "url": "https://www.atherenergy.com",
+    "domain": "atherenergy.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ev",
+      "hardware",
+      "climate",
+      "iot"
+    ],
+    "stage": "Growth",
+    "founded_year": 2013,
+    "what_they_do": "Connected electric two-wheelers, battery systems, and fast-charging grid engineered in India.",
+    "tech_signals": [
+      "C++",
+      "Python",
+      "Android",
+      "TypeScript",
+      "IoT"
+    ],
+    "hiring_signal": "Active firmware, cloud, and connected-vehicle software teams",
+    "github_org": "atherenergy",
+    "pick_reason": "IITM-born pioneer in Indian EV engineering with real vertical integration.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 3,
+      "runway": 4
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.atherenergy.com",
+      "hand_curated_shortlist"
+    ],
+    "robots_status": "allowed",
+    "published_emails": [
+      "customercare@atherenergy.com"
+    ]
+  },
+  {
+    "id": "st_qure",
+    "name": "Qure.ai",
+    "url": "https://www.qure.ai",
+    "domain": "qure.ai",
+    "city": "Mumbai",
+    "domain_tags": [
+      "healthtech",
+      "ai",
+      "computer-vision"
+    ],
+    "stage": "Series D",
+    "founded_year": 2016,
+    "what_they_do": "Deep learning medical imaging diagnostics for chest X-rays, head CT scans, and TB screening.",
+    "tech_signals": [
+      "Python",
+      "PyTorch",
+      "FastAPI",
+      "React",
+      "Docker"
+    ],
+    "hiring_signal": "Hiring medical AI and full-stack clinical workflow engineers",
+    "github_org": "qure-ai",
+    "pick_reason": "Real clinical impact deployed in 90+ countries with strong peer-reviewed AI research.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 29,
+    "love_score": 0.967,
+    "sources": [
+      "https://www.qure.ai",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_cashfree",
+    "name": "Cashfree Payments",
+    "url": "https://www.cashfree.com",
+    "domain": "cashfree.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "payments",
+      "api"
+    ],
+    "stage": "Series B",
+    "founded_year": 2015,
+    "what_they_do": "Payments, bulk payouts, KYC verification, and cross-border APIs for Indian merchants.",
+    "tech_signals": [
+      "Go",
+      "Java",
+      "Python",
+      "React",
+      "Kafka"
+    ],
+    "hiring_signal": "Active backend and developer API roles",
+    "github_org": "cashfree",
+    "pick_reason": "Strong YC-backed payments engineering org solving complex Indian banking rails.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.cashfree.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_juspay",
+    "name": "Juspay",
+    "url": "https://juspay.in",
+    "domain": "juspay.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "payments",
+      "infra",
+      "open-source"
+    ],
+    "stage": "Series C",
+    "founded_year": 2012,
+    "what_they_do": "Payment orchestration and open-source checkout/UPI rails powering India's largest apps.",
+    "tech_signals": [
+      "PureScript",
+      "Haskell",
+      "Rust",
+      "Nix",
+      "Kotlin"
+    ],
+    "hiring_signal": "Famous functional programming engineering culture",
+    "github_org": "juspay",
+    "pick_reason": "Home to Hyperswitch (Rust) and deep functional programming craft in Bengaluru.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 29,
+    "love_score": 0.967,
+    "sources": [
+      "https://juspay.in",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_groww",
+    "name": "Groww",
+    "url": "https://groww.in",
+    "domain": "groww.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "investing",
+      "consumer"
+    ],
+    "stage": "Growth",
+    "founded_year": 2016,
+    "what_they_do": "Retail investment platform for mutual funds, stocks, and ETFs across India.",
+    "tech_signals": [
+      "Java",
+      "Spring Boot",
+      "React",
+      "TypeScript",
+      "Kafka"
+    ],
+    "hiring_signal": "Active engineering blog and product tech roles",
+    "github_org": "groww",
+    "pick_reason": "Clean consumer product craft that brought millions of first-time investors online.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://groww.in",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_cred",
+    "name": "CRED",
+    "url": "https://cred.club",
+    "domain": "cred.club",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "consumer",
+      "payments"
+    ],
+    "stage": "Growth",
+    "founded_year": 2018,
+    "what_they_do": "High-trust fintech and credit management club for creditworthy individuals in India.",
+    "tech_signals": [
+      "Go",
+      "Java",
+      "React Native",
+      "TypeScript",
+      "AWS"
+    ],
+    "hiring_signal": "Publishes engineering teardowns and open-source frontend libraries",
+    "github_org": "CRED-CLUB",
+    "pick_reason": "High bar on frontend polish, design systems, and distributed payments infrastructure.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://cred.club",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_khatabook",
+    "name": "Khatabook",
+    "url": "https://khatabook.com",
+    "domain": "khatabook.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "smb",
+      "saas"
+    ],
+    "stage": "Series C",
+    "founded_year": 2018,
+    "what_they_do": "Digital ledger and financial management software for millions of Indian MSMEs.",
+    "tech_signals": [
+      "Python",
+      "Go",
+      "React Native",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Product engineering team building Bharat SMB tools",
+    "github_org": "khatabook",
+    "pick_reason": "Deep Bharat SMB distribution with crisp offline-first mobile engineering.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://khatabook.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_fi",
+    "name": "Fi Money",
+    "url": "https://fi.money",
+    "domain": "fi.money",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "banking",
+      "consumer"
+    ],
+    "stage": "Series C",
+    "founded_year": 2019,
+    "what_they_do": "Smart money management and banking experience built with Federal Bank.",
+    "tech_signals": [
+      "Go",
+      "React",
+      "TypeScript",
+      "Swift",
+      "Kotlin"
+    ],
+    "hiring_signal": "Strong mobile and backend engineering org",
+    "github_org": "epifi",
+    "pick_reason": "Ex-Google Pay founders building thoughtful consumer money tools.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://fi.money",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_jar",
+    "name": "Jar",
+    "url": "https://www.myjar.app",
+    "domain": "myjar.app",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "consumer",
+      "savings"
+    ],
+    "stage": "Series B",
+    "founded_year": 2021,
+    "what_they_do": "Automated daily micro-savings app investing spare change into digital gold for young Indians.",
+    "tech_signals": [
+      "Kotlin",
+      "Node.js",
+      "Go",
+      "PostgreSQL",
+      "AWS"
+    ],
+    "hiring_signal": "Product-obsessed growth and backend engineering teams",
+    "github_org": "",
+    "pick_reason": "Breakout consumer micro-savings product with strong retention loops.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.myjar.app",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_hyperverge",
+    "name": "HyperVerge",
+    "url": "https://www.hyperverge.co",
+    "domain": "hyperverge.co",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "fintech",
+      "identity",
+      "computer-vision"
+    ],
+    "stage": "Series A",
+    "founded_year": 2014,
+    "what_they_do": "AI-powered identity verification, onboarding, and fraud detection APIs for fintechs.",
+    "tech_signals": [
+      "Python",
+      "PyTorch",
+      "C++",
+      "Go",
+      "TypeScript"
+    ],
+    "hiring_signal": "IITM-born deep-tech CV & backend engineering team",
+    "github_org": "hyperverge",
+    "pick_reason": "Deep computer-vision expertise built cleanly out of IIT Madras.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 28,
+    "love_score": 0.933,
+    "sources": [
+      "https://www.hyperverge.co",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_bureau",
+    "name": "Bureau",
+    "url": "https://www.bureau.id",
+    "domain": "bureau.id",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "security",
+      "fraud",
+      "api"
+    ],
+    "stage": "Series B",
+    "founded_year": 2020,
+    "what_they_do": "Device intelligence, behavioral biometrics, and fraud prevention platform for digital businesses.",
+    "tech_signals": [
+      "Go",
+      "Python",
+      "TypeScript",
+      "Kafka",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Hiring security data and distributed systems engineers",
+    "github_org": "bureau-id",
+    "pick_reason": "Tough adversarial ML + low-latency risk scoring problem.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.bureau.id",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_orangehealth",
+    "name": "Orange Health Labs",
+    "url": "https://www.orangehealth.in",
+    "domain": "orangehealth.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "healthtech",
+      "consumer",
+      "diagnostics"
+    ],
+    "stage": "Series B",
+    "founded_year": 2020,
+    "what_they_do": "60-minute at-home diagnostic lab collection and structured health reporting across Indian metros.",
+    "tech_signals": [
+      "Python",
+      "Django",
+      "React",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Product and ops-tech engineering team",
+    "github_org": "",
+    "pick_reason": "High-NPS Indian consumer healthcare execution with sharp logistics tech.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://www.orangehealth.in",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_dozee",
+    "name": "Dozee",
+    "url": "https://www.dozee.health",
+    "domain": "dozee.health",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "healthtech",
+      "iot",
+      "ai",
+      "hardware"
+    ],
+    "stage": "Series A",
+    "founded_year": 2015,
+    "what_they_do": "Contactless under-mattress ballistocardiography vitals monitoring and early warning system for hospitals.",
+    "tech_signals": [
+      "Python",
+      "C",
+      "TensorFlow",
+      "React",
+      "AWS"
+    ],
+    "hiring_signal": "Signal-processing and clinical software engineers",
+    "github_org": "",
+    "pick_reason": "Invented genuinely impactful Indian hospital-grade contactless sensor hardware+AI.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://www.dozee.health",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_murf",
+    "name": "Murf AI",
+    "url": "https://murf.ai",
+    "domain": "murf.ai",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "voice",
+      "saas",
+      "media"
+    ],
+    "stage": "Series A",
+    "founded_year": 2020,
+    "what_they_do": "Studio-quality AI voice generation and dubbing platform built for global content teams.",
+    "tech_signals": [
+      "Python",
+      "PyTorch",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "hiring_signal": "Hiring speech ML and creative-tool frontend engineers",
+    "github_org": "murf-ai",
+    "pick_reason": "Strong global SaaS revenue from Bengaluru with deep speech synthesis research.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://murf.ai",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_devrev",
+    "name": "DevRev",
+    "url": "https://devrev.ai",
+    "domain": "devrev.ai",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "devtools",
+      "saas",
+      "enterprise"
+    ],
+    "stage": "Series A",
+    "founded_year": 2020,
+    "what_they_do": "AI-native platform connecting customer support, product management, and developer workflows.",
+    "tech_signals": [
+      "Go",
+      "TypeScript",
+      "React",
+      "Rust",
+      "Kubernetes"
+    ],
+    "hiring_signal": "Strong Bengaluru engineering center hiring full-stack and AI engineers",
+    "github_org": "devrev",
+    "pick_reason": "Founders built Nutanix; crisp modern knowledge-graph and Go/React stack.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 4,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://devrev.ai",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_scrut",
+    "name": "Scrut Automation",
+    "url": "https://www.scrut.io",
+    "domain": "scrut.io",
+    "city": "Gurugram",
+    "domain_tags": [
+      "security",
+      "compliance",
+      "saas",
+      "b2b"
+    ],
+    "stage": "Series A",
+    "founded_year": 2021,
+    "what_they_do": "Risk-first infosec compliance and governance automation platform for cloud-native firms.",
+    "tech_signals": [
+      "TypeScript",
+      "Node.js",
+      "React",
+      "Python",
+      "AWS"
+    ],
+    "hiring_signal": "Active Gurugram/Bengaluru engineering hiring",
+    "github_org": "",
+    "pick_reason": "Fast-growing NCR SaaS company solving global cloud risk monitoring.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.scrut.io",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_porter",
+    "name": "Porter",
+    "url": "https://porter.in",
+    "domain": "porter.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "logistics",
+      "marketplace",
+      "mobility"
+    ],
+    "stage": "Growth",
+    "founded_year": 2014,
+    "what_they_do": "Intra-city logistics marketplace connecting enterprises and consumers with mini-trucks and two-wheelers.",
+    "tech_signals": [
+      "Go",
+      "Java",
+      "Python",
+      "React",
+      "Kafka"
+    ],
+    "hiring_signal": "Active engineering blog and logistics optimization teams",
+    "github_org": "theporter",
+    "pick_reason": "Hard real-world Indian supply-chain & geo-dispatch engineering problems.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://porter.in",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_shiprocket",
+    "name": "Shiprocket",
+    "url": "https://www.shiprocket.in",
+    "domain": "shiprocket.in",
+    "city": "New Delhi",
+    "domain_tags": [
+      "logistics",
+      "ecommerce",
+      "saas"
+    ],
+    "stage": "Growth",
+    "founded_year": 2017,
+    "what_they_do": "E-commerce shipping aggregation, checkout, and fulfillment platform for Indian D2C brands.",
+    "tech_signals": [
+      "PHP",
+      "Go",
+      "Python",
+      "React",
+      "MySQL"
+    ],
+    "hiring_signal": "Delhi NCR engineering hub",
+    "github_org": "Shiprocket",
+    "pick_reason": "Backbone of Indian D2C logistics with scale ML/routing problems.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.shiprocket.in",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_darwinbox",
+    "name": "Darwinbox",
+    "url": "https://darwinbox.com",
+    "domain": "darwinbox.com",
+    "city": "Hyderabad",
+    "domain_tags": [
+      "saas",
+      "hrtech",
+      "enterprise"
+    ],
+    "stage": "Series D",
+    "founded_year": 2015,
+    "what_they_do": "Cloud enterprise HR and talent management platform built out of Hyderabad for global enterprises.",
+    "tech_signals": [
+      "Node.js",
+      "TypeScript",
+      "Angular",
+      "Python",
+      "MongoDB"
+    ],
+    "hiring_signal": "Hyderabad flagship SaaS engineering team",
+    "github_org": "",
+    "pick_reason": "Category-defining enterprise SaaS unicorn out of Hyderabad.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://darwinbox.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_whatfix",
+    "name": "Whatfix",
+    "url": "https://whatfix.com",
+    "domain": "whatfix.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "saas",
+      "enterprise",
+      "digital-adoption"
+    ],
+    "stage": "Series E",
+    "founded_year": 2014,
+    "what_they_do": "Digital adoption platform providing interactive in-app guidance and analytics for enterprise software.",
+    "tech_signals": [
+      "Java",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "AWS"
+    ],
+    "hiring_signal": "Strong SaaS product engineering culture",
+    "github_org": "Whatfix",
+    "pick_reason": "Steady, high-craft global B2B SaaS builder out of Bengaluru.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://whatfix.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_chargebee",
+    "name": "Chargebee",
+    "url": "https://www.chargebee.com",
+    "domain": "chargebee.com",
+    "city": "Chennai",
+    "domain_tags": [
+      "saas",
+      "fintech",
+      "billing",
+      "b2b"
+    ],
+    "stage": "Growth",
+    "founded_year": 2011,
+    "what_they_do": "Subscription billing and revenue recognition infrastructure for SaaS businesses worldwide.",
+    "tech_signals": [
+      "Java",
+      "Go",
+      "TypeScript",
+      "React",
+      "MySQL"
+    ],
+    "hiring_signal": "Deep Chennai SaaS engineering roots",
+    "github_org": "chargebee",
+    "pick_reason": "Foundational Chennai SaaS company with high-integrity billing systems.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.chargebee.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_moengage",
+    "name": "MoEngage",
+    "url": "https://www.moengage.com",
+    "domain": "moengage.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "saas",
+      "martech",
+      "data",
+      "ai"
+    ],
+    "stage": "Series E",
+    "founded_year": 2014,
+    "what_they_do": "Insights-led customer engagement and cross-channel messaging platform.",
+    "tech_signals": [
+      "Python",
+      "Go",
+      "React",
+      "TypeScript",
+      "Kafka"
+    ],
+    "hiring_signal": "High-throughput event processing engineering team",
+    "github_org": "moengage",
+    "pick_reason": "Massive real-time event throughput challenges engineered from Bengaluru.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://www.moengage.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_clevertap",
+    "name": "CleverTap",
+    "url": "https://clevertap.com",
+    "domain": "clevertap.com",
+    "city": "Mumbai",
+    "domain_tags": [
+      "saas",
+      "analytics",
+      "martech"
+    ],
+    "stage": "Series D",
+    "founded_year": 2013,
+    "what_they_do": "Real-time user retention and mobile analytics platform processing billions of daily events.",
+    "tech_signals": [
+      "Java",
+      "C++",
+      "Go",
+      "TypeScript",
+      "React"
+    ],
+    "hiring_signal": "Deep Mumbai systems & custom DB engineering team",
+    "github_org": "CleverTap",
+    "pick_reason": "Built their own high-performance in-memory user-profile database (TesseractDB) in Mumbai.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 5,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://clevertap.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_uniphore",
+    "name": "Uniphore",
+    "url": "https://www.uniphore.com",
+    "domain": "uniphore.com",
+    "city": "Chennai",
+    "domain_tags": [
+      "ai",
+      "voice",
+      "enterprise",
+      "saas"
+    ],
+    "stage": "Series E",
+    "founded_year": 2008,
+    "what_they_do": "Enterprise conversational AI, multimodal analytics, and zero-hallucination AI agents.",
+    "tech_signals": [
+      "Python",
+      "PyTorch",
+      "Java",
+      "TypeScript",
+      "Kubernetes"
+    ],
+    "hiring_signal": "Chennai/Bengaluru AI research & platform engineering",
+    "github_org": "",
+    "pick_reason": "One of India's earliest speech-AI startups incubated at IIT Madras.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.uniphore.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_dhiwise",
+    "name": "DhiWise",
+    "url": "https://www.dhiwise.com",
+    "domain": "dhiwise.com",
+    "city": "Surat",
+    "domain_tags": [
+      "devtools",
+      "ai",
+      "frontend"
+    ],
+    "stage": "Seed",
+    "founded_year": 2021,
+    "what_they_do": "Developer-focused design-to-code and frontend workflow automation platform.",
+    "tech_signals": [
+      "TypeScript",
+      "React",
+      "Flutter",
+      "Node.js",
+      "Python"
+    ],
+    "hiring_signal": "Lean engineering team shipping compiler/AST tooling",
+    "github_org": "DhiWise",
+    "pick_reason": "Strong AST/code-generation engineering coming out of Surat.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://www.dhiwise.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_toplyne",
+    "name": "Toplyne",
+    "url": "https://www.toplyne.io",
+    "domain": "toplyne.io",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "saas",
+      "data",
+      "gtm"
+    ],
+    "stage": "Series A",
+    "founded_year": 2021,
+    "what_they_do": "Behavioral AI platform that helps product-led SaaS teams convert free users to paid.",
+    "tech_signals": [
+      "Python",
+      "TypeScript",
+      "React",
+      "Snowflake",
+      "FastAPI"
+    ],
+    "hiring_signal": "Data & product engineers in Bengaluru",
+    "github_org": "",
+    "pick_reason": "Sharp Sequoia/Tiger-backed PLG analytics team with strong product taste.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://www.toplyne.io",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_finbox",
+    "name": "FinBox",
+    "url": "https://finbox.in",
+    "domain": "finbox.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "credit",
+      "api",
+      "ml"
+    ],
+    "stage": "Series A",
+    "founded_year": 2015,
+    "what_they_do": "Embedded digital lending, device-based underwriting, and bank statement analytics APIs.",
+    "tech_signals": [
+      "Python",
+      "Go",
+      "Kotlin",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Hiring risk-ML and fintech API engineers",
+    "github_org": "finbox-in",
+    "pick_reason": "Real credit-underwriting infra powering major Indian lenders.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://finbox.in",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_digio",
+    "name": "Digio",
+    "url": "https://www.digio.in",
+    "domain": "digio.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "identity",
+      "api",
+      "india-stack"
+    ],
+    "stage": "Series A",
+    "founded_year": 2016,
+    "what_they_do": "Aadhaar eSign, eNACH, and digital KYC document workflow APIs for Indian financial firms.",
+    "tech_signals": [
+      "Java",
+      "Go",
+      "TypeScript",
+      "Angular",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Lean, profitable fintech API engineering team",
+    "github_org": "",
+    "pick_reason": "Quiet, high-leverage India Stack company powering eSign for millions of users.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.digio.in",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_signzy",
+    "name": "Signzy",
+    "url": "https://www.signzy.com",
+    "domain": "signzy.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "identity",
+      "ai",
+      "api"
+    ],
+    "stage": "Series B",
+    "founded_year": 2015,
+    "what_they_do": "No-code KYC, video verification, and banking onboarding API marketplace.",
+    "tech_signals": [
+      "Node.js",
+      "Python",
+      "React",
+      "TypeScript",
+      "MongoDB"
+    ],
+    "hiring_signal": "Active backend and AI verification roles",
+    "github_org": "signzy",
+    "pick_reason": "Strong real-time video KYC and document AI infrastructure.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://www.signzy.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_exotel",
+    "name": "Exotel",
+    "url": "https://exotel.com",
+    "domain": "exotel.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "saas",
+      "telecom",
+      "ai",
+      "api"
+    ],
+    "stage": "Series D",
+    "founded_year": 2011,
+    "what_they_do": "Full-stack cloud communications, voice APIs, and conversational AI contact center platform.",
+    "tech_signals": [
+      "Go",
+      "Python",
+      "PHP",
+      "TypeScript",
+      "Kubernetes"
+    ],
+    "hiring_signal": "Hiring telecom systems and voice-AI engineers",
+    "github_org": "exotel",
+    "pick_reason": "Backbone of Indian business telephony & voice APIs.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://exotel.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_yellowai",
+    "name": "Yellow.ai",
+    "url": "https://yellow.ai",
+    "domain": "yellow.ai",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ai",
+      "saas",
+      "conversational-ai"
+    ],
+    "stage": "Series C",
+    "founded_year": 2016,
+    "what_they_do": "Enterprise conversational AI automation across voice, WhatsApp, and web channels.",
+    "tech_signals": [
+      "Python",
+      "Node.js",
+      "TypeScript",
+      "React",
+      "PyTorch"
+    ],
+    "hiring_signal": "Active LLM agent & full-stack engineering teams",
+    "github_org": "yellowmessenger",
+    "pick_reason": "Large global deployment of multilingual enterprise AI agents built from Bengaluru.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "https://yellow.ai",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_delhivery",
+    "name": "Delhivery",
+    "url": "https://www.delhivery.com",
+    "domain": "delhivery.com",
+    "city": "Gurugram",
+    "domain_tags": [
+      "logistics",
+      "supply-chain",
+      "ml",
+      "geo"
+    ],
+    "stage": "Public",
+    "founded_year": 2011,
+    "what_they_do": "Integrated express parcel logistics and supply-chain software platform across India.",
+    "tech_signals": [
+      "Python",
+      "Go",
+      "Java",
+      "Spark",
+      "PostgreSQL"
+    ],
+    "hiring_signal": "Strong data science and geo-addressing engineering org",
+    "github_org": "delhivery",
+    "pick_reason": "Fascinating Indian address-disambiguation and national logistics graph problems.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.delhivery.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_zepto",
+    "name": "Zepto",
+    "url": "https://www.zeptonow.com",
+    "domain": "zeptonow.com",
+    "city": "Mumbai",
+    "domain_tags": [
+      "consumer",
+      "quick-commerce",
+      "logistics"
+    ],
+    "stage": "Growth",
+    "founded_year": 2021,
+    "what_they_do": "10-minute quick commerce delivery network powered by hyperlocal dark-store inventory algorithms.",
+    "tech_signals": [
+      "Go",
+      "Java",
+      "Python",
+      "React Native",
+      "Kafka"
+    ],
+    "hiring_signal": "High-speed Mumbai/Bengaluru product and supply-chain engineering",
+    "github_org": "",
+    "pick_reason": "Brutal real-time inventory, ETA prediction, and dark-store routing engineering.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 3,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.zeptonow.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_dukaan",
+    "name": "Dukaan",
+    "url": "https://mydukaan.io",
+    "domain": "mydukaan.io",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "ecommerce",
+      "saas",
+      "ai"
+    ],
+    "stage": "Series A",
+    "founded_year": 2020,
+    "what_they_do": "High-speed D2C storefront infrastructure and merchant SaaS platform.",
+    "tech_signals": [
+      "Python",
+      "Django",
+      "React",
+      "TypeScript",
+      "Next.js"
+    ],
+    "hiring_signal": "Lean, outspoken product & frontend engineering team",
+    "github_org": "dukaan",
+    "pick_reason": "Sharp focus on web performance, crisp storefront UX, and lean execution.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "https://mydukaan.io",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_e2enetworks",
+    "name": "E2E Networks",
+    "url": "https://www.e2enetworks.com",
+    "domain": "e2enetworks.com",
+    "city": "Noida",
+    "domain_tags": [
+      "cloud",
+      "ai",
+      "infra",
+      "gpu"
+    ],
+    "stage": "Public",
+    "founded_year": 2009,
+    "what_they_do": "Indian hyperscale GPU and cloud infrastructure provider powering domestic AI model training.",
+    "tech_signals": [
+      "Python",
+      "Go",
+      "Linux",
+      "Kubernetes",
+      "CUDA"
+    ],
+    "hiring_signal": "Hiring cloud systems and GPU orchestration engineers",
+    "github_org": "e2enetworks",
+    "pick_reason": "India's homegrown GPU cloud infra champion.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 5,
+      "learning": 4,
+      "runway": 5
+    },
+    "rubric_total": 27,
+    "love_score": 0.9,
+    "sources": [
+      "https://www.e2enetworks.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_detect",
+    "name": "Detect Technologies",
+    "url": "https://detecttechnologies.com",
+    "domain": "detecttechnologies.com",
+    "city": "Chennai",
+    "domain_tags": [
+      "ai",
+      "iot",
+      "industrial",
+      "deeptech"
+    ],
+    "stage": "Series B",
+    "founded_year": 2016,
+    "what_they_do": "Industrial AI, computer vision, and ultrasonic sensors for refinery and plant safety.",
+    "tech_signals": [
+      "Python",
+      "PyTorch",
+      "C++",
+      "React",
+      "AWS"
+    ],
+    "hiring_signal": "IITM-incubated industrial AI engineering team",
+    "github_org": "",
+    "pick_reason": "Rare industrial deeptech out of IIT Madras with global Fortune-500 deployments.",
+    "rubric": {
+      "pedigree": 5,
+      "problem": 5,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 26,
+    "love_score": 0.867,
+    "sources": [
+      "https://detecttechnologies.com",
+      "hand_curated_shortlist"
+    ]
+  },
+  {
+    "id": "st_yc_aptible",
+    "name": "Aptible",
+    "url": "https://www.aptible.com",
+    "domain": "aptible.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "developer-tools",
+      "devsecops",
+      "devops",
+      "web-development"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "The No Infrastructure Platform as a Service",
+    "tech_signals": [
+      "TypeScript",
+      "Python"
+    ],
+    "hiring_signal": "YC Summer 2014 team (25 people)",
+    "github_org": "",
+    "pick_reason": "YC Summer 2014 India-based startup: The No Infrastructure Platform as a Service",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 25,
+    "love_score": 0.833,
+    "sources": [
+      "https://www.aptible.com",
+      "https://www.ycombinator.com/companies/aptible"
+    ]
+  },
+  {
+    "id": "st_yc_clear",
+    "name": "Clear",
+    "url": "https://clear.in/",
+    "domain": "clear.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "consumer-finance"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "Fintech SaaS platform for invoices, taxes, wealth management & credit.",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Summer 2014 team (900 people)",
+    "github_org": "",
+    "pick_reason": "YC Summer 2014 India-based startup: Fintech SaaS platform for invoices, taxes, wealth management & credit.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "https://clear.in/",
+      "https://www.ycombinator.com/companies/cleartax"
+    ]
+  },
+  {
+    "id": "st_yc_drip_capital",
+    "name": "Drip Capital",
+    "url": "http://dripcapital.com",
+    "domain": "dripcapital.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "Digital trade finance and B2B commerce company",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "Actively hiring on YC directory",
+    "github_org": "",
+    "pick_reason": "YC Summer 2015 India-based startup: Digital trade finance and B2B commerce company",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "http://dripcapital.com",
+      "https://www.ycombinator.com/companies/drip-capital"
+    ]
+  },
+  {
+    "id": "st_yc_redcarpetup",
+    "name": "RedCarpetUp",
+    "url": "http://redcarpetup.com",
+    "domain": "redcarpetup.com",
+    "city": "Gurugram",
+    "domain_tags": [
+      "fintech",
+      "india"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "Credit cards for Indians that banks cannot see",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Summer 2015 team (100 people)",
+    "github_org": "",
+    "pick_reason": "YC Summer 2015 India-based startup: Credit cards for Indians that banks cannot see",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "http://redcarpetup.com",
+      "https://www.ycombinator.com/companies/redcarpetup"
+    ]
+  },
+  {
+    "id": "st_yc_mimir",
+    "name": "Mimir",
+    "url": "https://mimirhq.com",
+    "domain": "mimirhq.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "education"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "A platform for STEM courses featuring automated grading, plagiarism\u2026",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Summer 2015 team (8 people)",
+    "github_org": "",
+    "pick_reason": "YC Summer 2015 India-based startup: A platform for STEM courses featuring automated grading, plagiarism\u2026",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 3,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 23,
+    "love_score": 0.767,
+    "sources": [
+      "https://mimirhq.com",
+      "https://www.ycombinator.com/companies/mimir"
+    ]
+  },
+  {
+    "id": "st_yc_golorry",
+    "name": "GoLorry",
+    "url": "http://www.golorry.com",
+    "domain": "golorry.com",
+    "city": "Hyderabad",
+    "domain_tags": [
+      "marketplace",
+      "logistics",
+      "india"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "Mobile marketplace for inter-city trucking in India",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Winter 2016 team (30 people)",
+    "github_org": "",
+    "pick_reason": "YC Winter 2016 India-based startup: Mobile marketplace for inter-city trucking in India",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 3,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 23,
+    "love_score": 0.767,
+    "sources": [
+      "http://www.golorry.com",
+      "https://www.ycombinator.com/companies/golorry"
+    ]
+  },
+  {
+    "id": "st_yc_meesho",
+    "name": "Meesho",
+    "url": "http://www.meesho.com",
+    "domain": "meesho.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "e-commerce",
+      "retail"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "Democratizing internet commerce for everyone in India",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "Actively hiring on YC directory",
+    "github_org": "",
+    "pick_reason": "YC Summer 2016 India-based startup: Democratizing internet commerce for everyone in India",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "http://www.meesho.com",
+      "https://www.ycombinator.com/companies/meesho"
+    ]
+  },
+  {
+    "id": "st_yc_innov8",
+    "name": "Innov8",
+    "url": "http://www.innov8.work",
+    "domain": "innov8.work",
+    "city": "New Delhi",
+    "domain_tags": [
+      "india"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "We provide co-working offices to startups, freelancers and SMEs in\u2026",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Summer 2016 team (100 people)",
+    "github_org": "",
+    "pick_reason": "YC Summer 2016 India-based startup: We provide co-working offices to startups, freelancers and SMEs in\u2026",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 3,
+      "traction": 3,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 22,
+    "love_score": 0.733,
+    "sources": [
+      "http://www.innov8.work",
+      "https://www.ycombinator.com/companies/innov8"
+    ]
+  },
+  {
+    "id": "st_yc_scribe",
+    "name": "Scribe",
+    "url": "http://tryscribe.com/",
+    "domain": "tryscribe.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "saas",
+      "b2b",
+      "ai"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "Scribe is an AI based Sales Development Representative that you can\u2026",
+    "tech_signals": [
+      "TypeScript",
+      "Python"
+    ],
+    "hiring_signal": "YC Winter 2017 team (15 people)",
+    "github_org": "",
+    "pick_reason": "YC Winter 2017 India-based startup: Scribe is an AI based Sales Development Representative that you can\u2026",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "http://tryscribe.com/",
+      "https://www.ycombinator.com/companies/scribe"
+    ]
+  },
+  {
+    "id": "st_yc_bulk_mro_industrial_supply",
+    "name": "Bulk MRO Industrial Supply",
+    "url": "http://www.bulkmro.com",
+    "domain": "bulkmro.com",
+    "city": "Mumbai",
+    "domain_tags": [
+      "fintech",
+      "b2b"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "Full Stack Fintech and Supply Chain Platform for Global Trade",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Winter 2017 team (170 people)",
+    "github_org": "",
+    "pick_reason": "YC Winter 2017 India-based startup: Full Stack Fintech and Supply Chain Platform for Global Trade",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "http://www.bulkmro.com",
+      "https://www.ycombinator.com/companies/bulk-mro-industrial-supply"
+    ]
+  },
+  {
+    "id": "st_yc_wifi_dabba_inc",
+    "name": "Wifi Dabba, Inc.",
+    "url": "https://dabba.com",
+    "domain": "dabba.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "hardware",
+      "crypto-/-web3",
+      "telecommunications"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "Decentralised broadband connectivity.",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "Actively hiring on YC directory",
+    "github_org": "",
+    "pick_reason": "YC Winter 2017 India-based startup: Decentralised broadband connectivity.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 3,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 23,
+    "love_score": 0.767,
+    "sources": [
+      "https://dabba.com",
+      "https://www.ycombinator.com/companies/wifi-dabba-inc"
+    ]
+  },
+  {
+    "id": "st_yc_playment",
+    "name": "Playment",
+    "url": "https://playment.io/",
+    "domain": "playment.io",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "crowdsourcing"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "Mechanical Turk for enterprises.",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Winter 2017 team (50 people)",
+    "github_org": "",
+    "pick_reason": "YC Winter 2017 India-based startup: Mechanical Turk for enterprises.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 3,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 23,
+    "love_score": 0.767,
+    "sources": [
+      "https://playment.io/",
+      "https://www.ycombinator.com/companies/playment"
+    ]
+  },
+  {
+    "id": "st_yc_onefin",
+    "name": "OneFin",
+    "url": "https://www.onefin.in",
+    "domain": "onefin.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "saas",
+      "api"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "Shopify for Financial Services",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "Actively hiring on YC directory",
+    "github_org": "",
+    "pick_reason": "YC Winter 2017 India-based startup: Shopify for Financial Services",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "https://www.onefin.in",
+      "https://www.ycombinator.com/companies/onefin"
+    ]
+  },
+  {
+    "id": "st_yc_dost_education",
+    "name": "Dost Education",
+    "url": "http://www.dosteducation.com/",
+    "domain": "dosteducation.com",
+    "city": "New Delhi",
+    "domain_tags": [
+      "education",
+      "nonprofit",
+      "india",
+      "data-science"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "Getting kids ready for school in India.",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Winter 2017 team (30 people)",
+    "github_org": "",
+    "pick_reason": "YC Winter 2017 India-based startup: Getting kids ready for school in India.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 3,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 23,
+    "love_score": 0.767,
+    "sources": [
+      "http://www.dosteducation.com/",
+      "https://www.ycombinator.com/companies/dost-education"
+    ]
+  },
+  {
+    "id": "st_yc_lotuspay",
+    "name": "LotusPay",
+    "url": "http://www.lotuspay.com",
+    "domain": "lotuspay.com",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "fintech",
+      "payments",
+      "india"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "Recurring payments solution for businesses in India.",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Summer 2017 team (5 people)",
+    "github_org": "",
+    "pick_reason": "YC Summer 2017 India-based startup: Recurring payments solution for businesses in India.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "http://www.lotuspay.com",
+      "https://www.ycombinator.com/companies/lotuspay"
+    ]
+  },
+  {
+    "id": "st_yc_algosurg_inc",
+    "name": "AlgoSurg Inc",
+    "url": "http://www.algosurg.ai",
+    "domain": "algosurg.ai",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "robotic-surgery",
+      "medical-devices",
+      "healthcare-it",
+      "ai"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "Surgical AI for medical device companies: Patient scan to robot-ready\u2026",
+    "tech_signals": [
+      "TypeScript",
+      "Python"
+    ],
+    "hiring_signal": "YC Winter 2018 team (3 people)",
+    "github_org": "",
+    "pick_reason": "YC Winter 2018 India-based startup: Surgical AI for medical device companies: Patient scan to robot-ready\u2026",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "http://www.algosurg.ai",
+      "https://www.ycombinator.com/companies/algosurg-inc"
+    ]
+  },
+  {
+    "id": "st_yc_helloverify",
+    "name": "Helloverify",
+    "url": "https://www.helloverify.ae",
+    "domain": "helloverify.ae",
+    "city": "Noida",
+    "domain_tags": [
+      "ai"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "Helloverify is a background screening platform (Checkr for India).",
+    "tech_signals": [
+      "TypeScript",
+      "Python"
+    ],
+    "hiring_signal": "Actively hiring on YC directory",
+    "github_org": "",
+    "pick_reason": "YC Winter 2018 India-based startup: Helloverify is a background screening platform (Checkr for India).",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "https://www.helloverify.ae",
+      "https://www.ycombinator.com/companies/helloverify"
+    ]
+  },
+  {
+    "id": "st_yc_ziffyhomes",
+    "name": "ZiffyHomes",
+    "url": "https://www.ziffyhomes.com/",
+    "domain": "ziffyhomes.com",
+    "city": "Gurugram",
+    "domain_tags": [
+      "real-estate",
+      "india"
+    ],
+    "stage": "Early",
+    "founded_year": 2020,
+    "what_they_do": "ZiffyHomes is managed corporate housing for white collar employees in\u2026",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "Actively hiring on YC directory",
+    "github_org": "",
+    "pick_reason": "YC Summer 2018 India-based startup: ZiffyHomes is managed corporate housing for white collar employees in\u2026",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 3,
+      "traction": 3,
+      "learning": 5,
+      "runway": 4
+    },
+    "rubric_total": 23,
+    "love_score": 0.767,
+    "sources": [
+      "https://www.ziffyhomes.com/",
+      "https://www.ycombinator.com/companies/ziffyhomes"
+    ]
+  },
+  {
+    "id": "st_yc_leena_ai",
+    "name": "Leena AI",
+    "url": "https://www.leena.ai",
+    "domain": "leena.ai",
+    "city": "New Delhi",
+    "domain_tags": [
+      "generative-ai",
+      "chatbot",
+      "enterprise-software",
+      "ai"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "We at Leena AI build a virtual assistant that answers employee's\u2026",
+    "tech_signals": [
+      "TypeScript",
+      "Python"
+    ],
+    "hiring_signal": "Actively hiring on YC directory",
+    "github_org": "",
+    "pick_reason": "YC Summer 2018 India-based startup: We at Leena AI build a virtual assistant that answers employee's\u2026",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "https://www.leena.ai",
+      "https://www.ycombinator.com/companies/leena-ai"
+    ]
+  },
+  {
+    "id": "st_yc_okcredit",
+    "name": "OkCredit",
+    "url": "https://www.okcredit.in",
+    "domain": "okcredit.in",
+    "city": "Bengaluru",
+    "domain_tags": [
+      "finops",
+      "fintech",
+      "payments",
+      "finance"
+    ],
+    "stage": "Growth",
+    "founded_year": 2020,
+    "what_they_do": "Simple and secure bookkeeping for Indian businesses.",
+    "tech_signals": [
+      "React",
+      "Node.js"
+    ],
+    "hiring_signal": "YC Summer 2018 team (70 people)",
+    "github_org": "",
+    "pick_reason": "YC Summer 2018 India-based startup: Simple and secure bookkeeping for Indian businesses.",
+    "rubric": {
+      "pedigree": 4,
+      "problem": 4,
+      "engineering": 4,
+      "traction": 4,
+      "learning": 4,
+      "runway": 4
+    },
+    "rubric_total": 24,
+    "love_score": 0.8,
+    "sources": [
+      "https://www.okcredit.in",
+      "https://www.ycombinator.com/companies/okcredit"
+    ]
+  }
+]

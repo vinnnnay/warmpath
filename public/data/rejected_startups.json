@@ -1,0 +1,82 @@
+[
+  {
+    "id": "rej_agency_devshop",
+    "name": "Apex Offshore IT Services",
+    "url": "https://example-agency.invalid",
+    "city": "Noida",
+    "rubric": {
+      "pedigree": 2,
+      "problem": 1,
+      "engineering": 1,
+      "traction": 3,
+      "learning": 2,
+      "runway": 3
+    },
+    "total_score": 12,
+    "rejection_reason": "Score 12/30 (<18 threshold): Outsourced services shop rather than a product startup; low product ownership for an intern."
+  },
+  {
+    "id": "rej_zombie_crypto",
+    "name": "MetaChain Rewards App",
+    "url": "https://example-zombie.invalid",
+    "city": "Bengaluru",
+    "rubric": {
+      "pedigree": 2,
+      "problem": 1,
+      "engineering": 1,
+      "traction": 1,
+      "learning": 2,
+      "runway": 1
+    },
+    "total_score": 8,
+    "rejection_reason": "Score 8/30 (<18 threshold): No product updates or active engineering footprint since 2022; weak runway signal."
+  },
+  {
+    "id": "rej_thin_wrapper",
+    "name": "PromptWrap Studio",
+    "url": "https://example-wrapper.invalid",
+    "city": "Mumbai",
+    "rubric": {
+      "pedigree": 2,
+      "problem": 2,
+      "engineering": 2,
+      "traction": 1,
+      "learning": 3,
+      "runway": 2
+    },
+    "total_score": 12,
+    "rejection_reason": "Score 12/30 (<18 threshold): Thin generic prompt wrapper with no clear moat, India wedge, or traction proof."
+  },
+  {
+    "id": "rej_mega_conglomerate",
+    "name": "Legacy Enterprise Corp India",
+    "url": "https://example-corp.invalid",
+    "city": "Mumbai",
+    "rubric": {
+      "pedigree": 3,
+      "problem": 3,
+      "engineering": 2,
+      "traction": 5,
+      "learning": 1,
+      "runway": 5
+    },
+    "total_score": 19,
+    "rejection_reason": "Excluded by size/fit rule: >5,000 employees; cold-emailing a founder/exec offers low intern mentorship slope."
+  },
+  {
+    "id": "rej_blocked_robots",
+    "name": "ClosedDirectory Co",
+    "url": "https://www.linkedin.com/company/example",
+    "city": "Bengaluru",
+    "rubric": {
+      "pedigree": 0,
+      "problem": 0,
+      "engineering": 0,
+      "traction": 0,
+      "learning": 0,
+      "runway": 0
+    },
+    "total_score": 0,
+    "rejection_reason": "Excluded by Terms & robots.txt rule: hosted on a domain that forbids automated reading."
+  }
+]

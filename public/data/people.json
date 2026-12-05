@@ -1,0 +1,3371 @@
+[
+  {
+    "id": "per_appsmith_1",
+    "startup_id": "st_appsmith",
+    "name": "Abhishek Nayak",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.appsmith.com",
+      "github": "https://github.com/abhisheknayak"
+    },
+    "github_handle": "abhisheknayak",
+    "bio_short": "Co-founder at Appsmith; previously built products in fintech and consumer mobile.",
+    "timeline": [
+      {
+        "org": "Appsmith",
+        "role": "Co-founder & CEO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.appsmith.com"
+      },
+      {
+        "org": "Edelweiss",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.appsmith.com"
+      }
+    ]
+  },
+  {
+    "id": "per_appsmith_2",
+    "startup_id": "st_appsmith",
+    "name": "Arpit Mohan",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.appsmith.com",
+      "github": "https://github.com/arpitmohan"
+    },
+    "github_handle": "arpitmohan",
+    "bio_short": "Co-founder & CTO at Appsmith; leads platform architecture and open-source engineering.",
+    "timeline": [
+      {
+        "org": "Appsmith",
+        "role": "Co-founder & CTO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.appsmith.com"
+      },
+      {
+        "org": "Exotel",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.appsmith.com"
+      }
+    ]
+  },
+  {
+    "id": "per_appsmith_3",
+    "startup_id": "st_appsmith",
+    "name": "Nikhil Nandagopal",
+    "role": "Co-founder & CPO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.appsmith.com",
+      "github": "https://github.com/Nikhil-Nandagopal"
+    },
+    "github_handle": "Nikhil-Nandagopal",
+    "bio_short": "Co-founder & CPO at Appsmith; focuses on developer UX and frontend workflows.",
+    "timeline": [
+      {
+        "org": "Appsmith",
+        "role": "Co-founder & CPO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.appsmith.com"
+      },
+      {
+        "org": "Cure.fit",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.appsmith.com"
+      }
+    ]
+  },
+  {
+    "id": "per_hasura_1",
+    "startup_id": "st_hasura",
+    "name": "Tanmai Gopal",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://hasura.io",
+      "github": "https://github.com/coco98"
+    },
+    "github_handle": "coco98",
+    "bio_short": "Co-founder & CEO at Hasura; creator of Hasura GraphQL Engine and IMAD MOOC.",
+    "timeline": [
+      {
+        "org": "Hasura",
+        "role": "Co-founder & CEO",
+        "from": "2017",
+        "to": "Present",
+        "source": "https://hasura.io"
+      },
+      {
+        "org": "34Cross",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2017",
+        "source": "https://hasura.io"
+      }
+    ]
+  },
+  {
+    "id": "per_hasura_2",
+    "startup_id": "st_hasura",
+    "name": "Rajoshi Ghosh",
+    "role": "Co-founder & COO",
+    "is_founder": true,
+    "links": {
+      "site": "https://hasura.io",
+      "github": "https://github.com/rajoshig"
+    },
+    "github_handle": "rajoshig",
+    "bio_short": "Co-founder & COO at Hasura; leads operations, community, and developer ecosystems.",
+    "timeline": [
+      {
+        "org": "Hasura",
+        "role": "Co-founder & COO",
+        "from": "2017",
+        "to": "Present",
+        "source": "https://hasura.io"
+      },
+      {
+        "org": "34Cross",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2017",
+        "source": "https://hasura.io"
+      }
+    ]
+  },
+  {
+    "id": "per_chatwoot_1",
+    "startup_id": "st_chatwoot",
+    "name": "Pranav Raj",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.chatwoot.com",
+      "github": "https://github.com/pranavrajs"
+    },
+    "github_handle": "pranavrajs",
+    "bio_short": "Co-founder & CEO at Chatwoot; builds open-source customer communication software.",
+    "timeline": [
+      {
+        "org": "Chatwoot",
+        "role": "Co-founder & CEO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.chatwoot.com"
+      },
+      {
+        "org": "MobMe",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.chatwoot.com"
+      }
+    ]
+  },
+  {
+    "id": "per_chatwoot_2",
+    "startup_id": "st_chatwoot",
+    "name": "Sojan Jose",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.chatwoot.com",
+      "github": "https://github.com/sojan-official"
+    },
+    "github_handle": "sojan-official",
+    "bio_short": "Co-founder & CTO at Chatwoot; leads Rails backend and real-time messaging infrastructure.",
+    "timeline": [
+      {
+        "org": "Chatwoot",
+        "role": "Co-founder & CTO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.chatwoot.com"
+      },
+      {
+        "org": "MobMe",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.chatwoot.com"
+      }
+    ]
+  },
+  {
+    "id": "per_signoz_1",
+    "startup_id": "st_signoz",
+    "name": "Pranay Prateek",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://signoz.io",
+      "github": "https://github.com/pranay01"
+    },
+    "github_handle": "pranay01",
+    "bio_short": "Co-founder at SigNoz; previously product & engineering roles in India.",
+    "timeline": [
+      {
+        "org": "SigNoz",
+        "role": "Co-founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://signoz.io"
+      },
+      {
+        "org": "Microsoft",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://signoz.io"
+      }
+    ]
+  },
+  {
+    "id": "per_signoz_2",
+    "startup_id": "st_signoz",
+    "name": "Ankit Nayan",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://signoz.io",
+      "github": "https://github.com/ankitnayan"
+    },
+    "github_handle": "ankitnayan",
+    "bio_short": "Co-founder & CTO at SigNoz; works on ClickHouse query pipelines and OpenTelemetry ingestion.",
+    "timeline": [
+      {
+        "org": "SigNoz",
+        "role": "Co-founder & CTO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://signoz.io"
+      },
+      {
+        "org": "Gartner",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://signoz.io"
+      }
+    ]
+  },
+  {
+    "id": "per_plane_1",
+    "startup_id": "st_plane",
+    "name": "Vamsi Kurama",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://plane.so",
+      "github": "https://github.com/vamsikurama"
+    },
+    "github_handle": "vamsikurama",
+    "bio_short": "Co-founder & CEO at Plane; building extensible open-source work management.",
+    "timeline": [
+      {
+        "org": "Plane",
+        "role": "Co-founder & CEO",
+        "from": "2022",
+        "to": "Present",
+        "source": "https://plane.so"
+      },
+      {
+        "org": "Caravel Labs",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2022",
+        "source": "https://plane.so"
+      }
+    ]
+  },
+  {
+    "id": "per_plane_2",
+    "startup_id": "st_plane",
+    "name": "Pavan Kumar",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://plane.so",
+      "github": "https://github.com/pavan-makeplane"
+    },
+    "github_handle": "pavan-makeplane",
+    "bio_short": "Co-founder & CTO at Plane; leads architecture and open-source product engineering.",
+    "timeline": [
+      {
+        "org": "Plane",
+        "role": "Co-founder & CTO",
+        "from": "2022",
+        "to": "Present",
+        "source": "https://plane.so"
+      },
+      {
+        "org": "Caravel Labs",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2022",
+        "source": "https://plane.so"
+      }
+    ]
+  },
+  {
+    "id": "per_tooljet_1",
+    "startup_id": "st_tooljet",
+    "name": "Navaneeth Padanna Kalathil",
+    "role": "Founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.tooljet.com",
+      "github": "https://github.com/navaneethpk"
+    },
+    "github_handle": "navaneethpk",
+    "bio_short": "Founder & CEO at ToolJet; longtime open-source builder from Kerala.",
+    "timeline": [
+      {
+        "org": "ToolJet",
+        "role": "Founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.tooljet.com"
+      },
+      {
+        "org": "MobMe",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.tooljet.com"
+      }
+    ]
+  },
+  {
+    "id": "per_hoppscotch_1",
+    "startup_id": "st_hoppscotch",
+    "name": "Liyas Thomas",
+    "role": "Founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://hoppscotch.io",
+      "github": "https://github.com/liyasthomas"
+    },
+    "github_handle": "liyasthomas",
+    "bio_short": "Creator and CEO of Hoppscotch; passionate about web standards and minimal developer tools.",
+    "timeline": [
+      {
+        "org": "Hoppscotch",
+        "role": "Founder & CEO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://hoppscotch.io"
+      }
+    ]
+  },
+  {
+    "id": "per_frappe_1",
+    "startup_id": "st_frappe",
+    "name": "Rushabh Mehta",
+    "role": "Founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://frappe.io",
+      "github": "https://github.com/rmehta"
+    },
+    "github_handle": "rmehta",
+    "bio_short": "Founder of Frappe and ERPNext; writes openly about bootstrapped SaaS and open source.",
+    "timeline": [
+      {
+        "org": "Frappe",
+        "role": "Founder & CEO",
+        "from": "2008",
+        "to": "Present",
+        "source": "https://frappe.io"
+      }
+    ]
+  },
+  {
+    "id": "per_last9_1",
+    "startup_id": "st_last9",
+    "name": "Nishant Modak",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://last9.io",
+      "github": "https://github.com/nishantmodak"
+    },
+    "github_handle": "nishantmodak",
+    "bio_short": "Co-founder & CEO at Last9; previously engineering leader at Helpshift.",
+    "timeline": [
+      {
+        "org": "Last9",
+        "role": "Co-founder & CEO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://last9.io"
+      },
+      {
+        "org": "Helpshift",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://last9.io"
+      }
+    ]
+  },
+  {
+    "id": "per_last9_2",
+    "startup_id": "st_last9",
+    "name": "Piyush Verma",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://last9.io",
+      "github": "https://github.com/mescanef"
+    },
+    "github_handle": "mescanef",
+    "bio_short": "Co-founder & CTO at Last9; systems engineer focused on time-series telemetry and reliability.",
+    "timeline": [
+      {
+        "org": "Last9",
+        "role": "Co-founder & CTO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://last9.io"
+      },
+      {
+        "org": "TrustingSocial",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://last9.io"
+      }
+    ]
+  },
+  {
+    "id": "per_razorpay_1",
+    "startup_id": "st_razorpay",
+    "name": "Harshil Mathur",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://razorpay.com",
+      "github": "https://github.com/harshilmathur"
+    },
+    "github_handle": "harshilmathur",
+    "bio_short": "Co-founder & CEO at Razorpay; helped bring developer-friendly payments to India.",
+    "timeline": [
+      {
+        "org": "Razorpay",
+        "role": "Co-founder & CEO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://razorpay.com"
+      },
+      {
+        "org": "Schlumberger",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://razorpay.com"
+      }
+    ]
+  },
+  {
+    "id": "per_razorpay_2",
+    "startup_id": "st_razorpay",
+    "name": "Shashank Kumar",
+    "role": "Co-founder & MD",
+    "is_founder": true,
+    "links": {
+      "site": "https://razorpay.com",
+      "github": "https://github.com/shashankkumar"
+    },
+    "github_handle": "shashankkumar",
+    "bio_short": "Co-founder at Razorpay; led core payment architecture and product engineering.",
+    "timeline": [
+      {
+        "org": "Razorpay",
+        "role": "Co-founder & MD",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://razorpay.com"
+      },
+      {
+        "org": "Microsoft",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://razorpay.com"
+      }
+    ]
+  },
+  {
+    "id": "per_zerodha_1",
+    "startup_id": "st_zerodha",
+    "name": "Kailash Nadh",
+    "role": "CTO",
+    "is_founder": false,
+    "links": {
+      "site": "https://zerodha.com",
+      "github": "https://github.com/knadh"
+    },
+    "github_handle": "knadh",
+    "bio_short": "CTO at Zerodha; prolific open-source author (listmonk, dictpress) and FOSS advocate.",
+    "timeline": [
+      {
+        "org": "Zerodha",
+        "role": "CTO",
+        "from": "2010",
+        "to": "Present",
+        "source": "https://zerodha.com"
+      }
+    ]
+  },
+  {
+    "id": "per_zerodha_2",
+    "startup_id": "st_zerodha",
+    "name": "Nithin Kamath",
+    "role": "Founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://zerodha.com"
+    },
+    "github_handle": "",
+    "bio_short": "Founder & CEO at Zerodha and Rainmatter.",
+    "timeline": [
+      {
+        "org": "Zerodha",
+        "role": "Founder & CEO",
+        "from": "2010",
+        "to": "Present",
+        "source": "https://zerodha.com"
+      }
+    ]
+  },
+  {
+    "id": "per_postman_1",
+    "startup_id": "st_postman",
+    "name": "Abhinav Asthana",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.postman.com",
+      "github": "https://github.com/a85"
+    },
+    "github_handle": "a85",
+    "bio_short": "Co-founder & CEO at Postman; started Postman as a Chrome extension in Bengaluru.",
+    "timeline": [
+      {
+        "org": "Postman",
+        "role": "Co-founder & CEO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://www.postman.com"
+      },
+      {
+        "org": "Yahoo",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://www.postman.com"
+      }
+    ]
+  },
+  {
+    "id": "per_postman_2",
+    "startup_id": "st_postman",
+    "name": "Ankit Sobti",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.postman.com",
+      "github": "https://github.com/ankitsobti"
+    },
+    "github_handle": "ankitsobti",
+    "bio_short": "Co-founder & CTO at Postman; leads platform architecture and engineering.",
+    "timeline": [
+      {
+        "org": "Postman",
+        "role": "Co-founder & CTO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://www.postman.com"
+      },
+      {
+        "org": "Adobe",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://www.postman.com"
+      }
+    ]
+  },
+  {
+    "id": "per_browserstack_1",
+    "startup_id": "st_browserstack",
+    "name": "Ritesh Arora",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.browserstack.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at BrowserStack.",
+    "timeline": [
+      {
+        "org": "BrowserStack",
+        "role": "Co-founder & CEO",
+        "from": "2011",
+        "to": "Present",
+        "source": "https://www.browserstack.com"
+      }
+    ]
+  },
+  {
+    "id": "per_browserstack_2",
+    "startup_id": "st_browserstack",
+    "name": "Nakul Aggarwal",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.browserstack.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at BrowserStack; leads device cloud infrastructure.",
+    "timeline": [
+      {
+        "org": "BrowserStack",
+        "role": "Co-founder & CTO",
+        "from": "2011",
+        "to": "Present",
+        "source": "https://www.browserstack.com"
+      }
+    ]
+  },
+  {
+    "id": "per_setu_1",
+    "startup_id": "st_setu",
+    "name": "Sahil Kini",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://setu.co",
+      "github": "https://github.com/sahilkini"
+    },
+    "github_handle": "sahilkini",
+    "bio_short": "Co-founder at Setu; deeply involved in India Stack and Account Aggregator standards.",
+    "timeline": [
+      {
+        "org": "Setu",
+        "role": "Co-founder & CEO",
+        "from": "2018",
+        "to": "Present",
+        "source": "https://setu.co"
+      },
+      {
+        "org": "Aspada",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2018",
+        "source": "https://setu.co"
+      }
+    ]
+  },
+  {
+    "id": "per_setu_2",
+    "startup_id": "st_setu",
+    "name": "Nikhil Kumar",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://setu.co"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Setu; former Fellow at iSPIRT working on UPI and digital public goods.",
+    "timeline": [
+      {
+        "org": "Setu",
+        "role": "Co-founder",
+        "from": "2018",
+        "to": "Present",
+        "source": "https://setu.co"
+      },
+      {
+        "org": "iSPIRT",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2018",
+        "source": "https://setu.co"
+      }
+    ]
+  },
+  {
+    "id": "per_sarvam_1",
+    "startup_id": "st_sarvam",
+    "name": "Vivek Raghavan",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.sarvam.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Sarvam AI; formerly Chief AI Evangelist at EkStep and AI4Bharat.",
+    "timeline": [
+      {
+        "org": "Sarvam AI",
+        "role": "Co-founder",
+        "from": "2023",
+        "to": "Present",
+        "source": "https://www.sarvam.ai"
+      },
+      {
+        "org": "EkStep",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2023",
+        "source": "https://www.sarvam.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_sarvam_2",
+    "startup_id": "st_sarvam",
+    "name": "Pratyush Kumar",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.sarvam.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Sarvam AI; co-founded AI4Bharat and previously researched at IBM & Microsoft.",
+    "timeline": [
+      {
+        "org": "Sarvam AI",
+        "role": "Co-founder",
+        "from": "2023",
+        "to": "Present",
+        "source": "https://www.sarvam.ai"
+      },
+      {
+        "org": "IIT Madras",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2023",
+        "source": "https://www.sarvam.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_truefoundry_1",
+    "startup_id": "st_truefoundry",
+    "name": "Nikunj Bajaj",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.truefoundry.com",
+      "github": "https://github.com/nikunjbajaj"
+    },
+    "github_handle": "nikunjbajaj",
+    "bio_short": "Co-founder & CEO at TrueFoundry; previously led ML infra teams at Meta.",
+    "timeline": [
+      {
+        "org": "TrueFoundry",
+        "role": "Co-founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.truefoundry.com"
+      },
+      {
+        "org": "Facebook",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.truefoundry.com"
+      }
+    ]
+  },
+  {
+    "id": "per_truefoundry_2",
+    "startup_id": "st_truefoundry",
+    "name": "Anuraag Gutgutia",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.truefoundry.com",
+      "github": "https://github.com/anuraag2601"
+    },
+    "github_handle": "anuraag2601",
+    "bio_short": "Co-founder & CTO at TrueFoundry; ex-Google infra engineer.",
+    "timeline": [
+      {
+        "org": "TrueFoundry",
+        "role": "Co-founder & CTO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.truefoundry.com"
+      },
+      {
+        "org": "Google",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.truefoundry.com"
+      }
+    ]
+  },
+  {
+    "id": "per_portkey_1",
+    "startup_id": "st_portkey",
+    "name": "Rohit Agarwal",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://portkey.ai",
+      "github": "https://github.com/rhtag"
+    },
+    "github_handle": "rhtag",
+    "bio_short": "Co-founder & CEO at Portkey; previously product leadership at Observe.AI.",
+    "timeline": [
+      {
+        "org": "Portkey",
+        "role": "Co-founder & CEO",
+        "from": "2023",
+        "to": "Present",
+        "source": "https://portkey.ai"
+      },
+      {
+        "org": "Observe.AI",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2023",
+        "source": "https://portkey.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_portkey_2",
+    "startup_id": "st_portkey",
+    "name": "Ayush Garg",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://portkey.ai",
+      "github": "https://github.com/ayush-portkey"
+    },
+    "github_handle": "ayush-portkey",
+    "bio_short": "Co-founder & CTO at Portkey; leads open-source AI gateway runtime.",
+    "timeline": [
+      {
+        "org": "Portkey",
+        "role": "Co-founder & CTO",
+        "from": "2023",
+        "to": "Present",
+        "source": "https://portkey.ai"
+      },
+      {
+        "org": "Observe.AI",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2023",
+        "source": "https://portkey.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_composio_1",
+    "startup_id": "st_composio",
+    "name": "Soham Ganatra",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://composio.dev",
+      "github": "https://github.com/sohamganatra"
+    },
+    "github_handle": "sohamganatra",
+    "bio_short": "Co-founder & CEO at Composio; previously engineering at Rubrik.",
+    "timeline": [
+      {
+        "org": "Composio",
+        "role": "Co-founder & CEO",
+        "from": "2024",
+        "to": "Present",
+        "source": "https://composio.dev"
+      },
+      {
+        "org": "Rubrik",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2024",
+        "source": "https://composio.dev"
+      }
+    ]
+  },
+  {
+    "id": "per_composio_2",
+    "startup_id": "st_composio",
+    "name": "Karan Vaidya",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://composio.dev",
+      "github": "https://github.com/kaavee315"
+    },
+    "github_handle": "kaavee315",
+    "bio_short": "Co-founder & CTO at Composio; builds agent SDKs and tool auth infrastructure.",
+    "timeline": [
+      {
+        "org": "Composio",
+        "role": "Co-founder & CTO",
+        "from": "2024",
+        "to": "Present",
+        "source": "https://composio.dev"
+      },
+      {
+        "org": "Google",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2024",
+        "source": "https://composio.dev"
+      }
+    ]
+  },
+  {
+    "id": "per_supertokens_1",
+    "startup_id": "st_supertokens",
+    "name": "Rishabh Poddar",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://supertokens.com",
+      "github": "https://github.com/rishabhpoddar"
+    },
+    "github_handle": "rishabhpoddar",
+    "bio_short": "Co-founder & CEO at SuperTokens; writes technical deep dives on auth architecture.",
+    "timeline": [
+      {
+        "org": "SuperTokens",
+        "role": "Co-founder & CEO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://supertokens.com"
+      },
+      {
+        "org": "Visa",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://supertokens.com"
+      }
+    ]
+  },
+  {
+    "id": "per_supertokens_2",
+    "startup_id": "st_supertokens",
+    "name": "Advait Ruia",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://supertokens.com",
+      "github": "https://github.com/advaitruia"
+    },
+    "github_handle": "advaitruia",
+    "bio_short": "Co-founder & CTO at SuperTokens; oversees core auth engine and SDKs.",
+    "timeline": [
+      {
+        "org": "SuperTokens",
+        "role": "Co-founder & CTO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://supertokens.com"
+      }
+    ]
+  },
+  {
+    "id": "per_smallcase_1",
+    "startup_id": "st_smallcase",
+    "name": "Vasanth Kamath",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.smallcase.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at smallcase; building retail wealth infrastructure in India.",
+    "timeline": [
+      {
+        "org": "smallcase",
+        "role": "Co-founder & CEO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://www.smallcase.com"
+      },
+      {
+        "org": "Edelweiss",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://www.smallcase.com"
+      }
+    ]
+  },
+  {
+    "id": "per_smallcase_2",
+    "startup_id": "st_smallcase",
+    "name": "Rohan Gupta",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.smallcase.com",
+      "github": "https://github.com/rohan-smallcase"
+    },
+    "github_handle": "rohan-smallcase",
+    "bio_short": "Co-founder & CTO at smallcase; leads engineering and Gateway APIs.",
+    "timeline": [
+      {
+        "org": "smallcase",
+        "role": "Co-founder & CTO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://www.smallcase.com"
+      },
+      {
+        "org": "Tapzo",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://www.smallcase.com"
+      }
+    ]
+  },
+  {
+    "id": "per_jupiter_1",
+    "startup_id": "st_jupiter",
+    "name": "Jitendra Gupta",
+    "role": "Founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://jupiter.money"
+    },
+    "github_handle": "",
+    "bio_short": "Founder of Jupiter and Citrus Pay.",
+    "timeline": [
+      {
+        "org": "Jupiter",
+        "role": "Founder & CEO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://jupiter.money"
+      },
+      {
+        "org": "PayU",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://jupiter.money"
+      }
+    ]
+  },
+  {
+    "id": "per_sprinto_1",
+    "startup_id": "st_sprinto",
+    "name": "Girish Redekar",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://sprinto.com",
+      "github": "https://github.com/girishredekar"
+    },
+    "github_handle": "girishredekar",
+    "bio_short": "Co-founder & CEO at Sprinto; previously co-founded Recruiterbox.",
+    "timeline": [
+      {
+        "org": "Sprinto",
+        "role": "Co-founder & CEO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://sprinto.com"
+      },
+      {
+        "org": "Recruiterbox",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://sprinto.com"
+      }
+    ]
+  },
+  {
+    "id": "per_sprinto_2",
+    "startup_id": "st_sprinto",
+    "name": "Raghuveer Kancherla",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://sprinto.com",
+      "github": "https://github.com/raghuveerk"
+    },
+    "github_handle": "raghuveerk",
+    "bio_short": "Co-founder & CTO at Sprinto; repeat founder building automated compliance checks.",
+    "timeline": [
+      {
+        "org": "Sprinto",
+        "role": "Co-founder & CTO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://sprinto.com"
+      },
+      {
+        "org": "Recruiterbox",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://sprinto.com"
+      }
+    ]
+  },
+  {
+    "id": "per_rocketlane_1",
+    "startup_id": "st_rocketlane",
+    "name": "Srikrishnan Ganesan",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.rocketlane.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Rocketlane; previously co-founded Konotor (acquired by Freshworks).",
+    "timeline": [
+      {
+        "org": "Rocketlane",
+        "role": "Co-founder & CEO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://www.rocketlane.com"
+      },
+      {
+        "org": "Freshworks",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://www.rocketlane.com"
+      }
+    ]
+  },
+  {
+    "id": "per_rocketlane_2",
+    "startup_id": "st_rocketlane",
+    "name": "Deepak Bala",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.rocketlane.com",
+      "github": "https://github.com/deepakbala"
+    },
+    "github_handle": "deepakbala",
+    "bio_short": "Co-founder & CTO at Rocketlane; leads platform engineering.",
+    "timeline": [
+      {
+        "org": "Rocketlane",
+        "role": "Co-founder & CTO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://www.rocketlane.com"
+      },
+      {
+        "org": "Freshworks",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://www.rocketlane.com"
+      }
+    ]
+  },
+  {
+    "id": "per_atomicwork_1",
+    "startup_id": "st_atomicwork",
+    "name": "Vijay Rayapati",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.atomicwork.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Atomicwork; previously founded Minjar (acquired by Nutanix).",
+    "timeline": [
+      {
+        "org": "Atomicwork",
+        "role": "Co-founder & CEO",
+        "from": "2022",
+        "to": "Present",
+        "source": "https://www.atomicwork.com"
+      },
+      {
+        "org": "Minjar",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2022",
+        "source": "https://www.atomicwork.com"
+      }
+    ]
+  },
+  {
+    "id": "per_atomicwork_2",
+    "startup_id": "st_atomicwork",
+    "name": "Kiran Darisi",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.atomicwork.com",
+      "github": "https://github.com/kirandarisi"
+    },
+    "github_handle": "kirandarisi",
+    "bio_short": "Co-founder & CTO at Atomicwork; former VP Engineering at Freshworks.",
+    "timeline": [
+      {
+        "org": "Atomicwork",
+        "role": "Co-founder & CTO",
+        "from": "2022",
+        "to": "Present",
+        "source": "https://www.atomicwork.com"
+      },
+      {
+        "org": "Freshworks",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2022",
+        "source": "https://www.atomicwork.com"
+      }
+    ]
+  },
+  {
+    "id": "per_facets_1",
+    "startup_id": "st_facets",
+    "name": "Anshuman Bhartiya",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.facets.cloud",
+      "github": "https://github.com/anshumanbhartiya"
+    },
+    "github_handle": "anshumanbhartiya",
+    "bio_short": "Co-founder & CEO at Facets.cloud; previously Head of Engineering at Capillary.",
+    "timeline": [
+      {
+        "org": "Facets.cloud",
+        "role": "Co-founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.facets.cloud"
+      },
+      {
+        "org": "Capillary Technologies",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.facets.cloud"
+      }
+    ]
+  },
+  {
+    "id": "per_facets_2",
+    "startup_id": "st_facets",
+    "name": "Rohit Raveendran",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.facets.cloud",
+      "github": "https://github.com/rohitraveendran"
+    },
+    "github_handle": "rohitraveendran",
+    "bio_short": "Co-founder & CTO at Facets.cloud; built cloud-scale infra tooling.",
+    "timeline": [
+      {
+        "org": "Facets.cloud",
+        "role": "Co-founder & CTO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.facets.cloud"
+      },
+      {
+        "org": "Capillary Technologies",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.facets.cloud"
+      }
+    ]
+  },
+  {
+    "id": "per_ultrahuman_1",
+    "startup_id": "st_ultrahuman",
+    "name": "Mohit Kumar",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.ultrahuman.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Ultrahuman; previously co-founded Runnr (merged with Zomato).",
+    "timeline": [
+      {
+        "org": "Ultrahuman",
+        "role": "Co-founder & CEO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.ultrahuman.com"
+      },
+      {
+        "org": "Runnr",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.ultrahuman.com"
+      }
+    ]
+  },
+  {
+    "id": "per_ultrahuman_2",
+    "startup_id": "st_ultrahuman",
+    "name": "Vatsal Singhal",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.ultrahuman.com",
+      "github": "https://github.com/vatsalsinghal"
+    },
+    "github_handle": "vatsalsinghal",
+    "bio_short": "Co-founder & CTO at Ultrahuman; leads hardware-software systems.",
+    "timeline": [
+      {
+        "org": "Ultrahuman",
+        "role": "Co-founder & CTO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.ultrahuman.com"
+      },
+      {
+        "org": "Runnr",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.ultrahuman.com"
+      }
+    ]
+  },
+  {
+    "id": "per_pixxel_1",
+    "startup_id": "st_pixxel",
+    "name": "Awais Ahmed",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.pixxel.space"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Pixxel; started building Hyperloop pods at BITS Pilani.",
+    "timeline": [
+      {
+        "org": "Pixxel",
+        "role": "Co-founder & CEO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.pixxel.space"
+      },
+      {
+        "org": "Hyperloop India",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.pixxel.space"
+      }
+    ]
+  },
+  {
+    "id": "per_pixxel_2",
+    "startup_id": "st_pixxel",
+    "name": "Kshitij Khandelwal",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.pixxel.space"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Pixxel; leads satellite payload and imaging systems.",
+    "timeline": [
+      {
+        "org": "Pixxel",
+        "role": "Co-founder & CTO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://www.pixxel.space"
+      },
+      {
+        "org": "Hyperloop India",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://www.pixxel.space"
+      }
+    ]
+  },
+  {
+    "id": "per_agnikul_1",
+    "startup_id": "st_agnikul",
+    "name": "Srinath Ravichandran",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://agnikul.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Agnikul Cosmos; building configurable orbital rockets.",
+    "timeline": [
+      {
+        "org": "Agnikul Cosmos",
+        "role": "Co-founder & CEO",
+        "from": "2017",
+        "to": "Present",
+        "source": "https://agnikul.in"
+      },
+      {
+        "org": "Los Alamos",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2017",
+        "source": "https://agnikul.in"
+      }
+    ]
+  },
+  {
+    "id": "per_agnikul_2",
+    "startup_id": "st_agnikul",
+    "name": "Moin SPM",
+    "role": "Co-founder & COO",
+    "is_founder": true,
+    "links": {
+      "site": "https://agnikul.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & COO at Agnikul Cosmos; leads mission operations and manufacturing.",
+    "timeline": [
+      {
+        "org": "Agnikul Cosmos",
+        "role": "Co-founder & COO",
+        "from": "2017",
+        "to": "Present",
+        "source": "https://agnikul.in"
+      }
+    ]
+  },
+  {
+    "id": "per_skyroot_1",
+    "startup_id": "st_skyroot",
+    "name": "Pawan Kumar Chandana",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://skyroot.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Skyroot Aerospace; former ISRO launch vehicle scientist.",
+    "timeline": [
+      {
+        "org": "Skyroot Aerospace",
+        "role": "Co-founder & CEO",
+        "from": "2018",
+        "to": "Present",
+        "source": "https://skyroot.in"
+      },
+      {
+        "org": "ISRO",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2018",
+        "source": "https://skyroot.in"
+      }
+    ]
+  },
+  {
+    "id": "per_skyroot_2",
+    "startup_id": "st_skyroot",
+    "name": "Naga Bharath Daka",
+    "role": "Co-founder & COO",
+    "is_founder": true,
+    "links": {
+      "site": "https://skyroot.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & COO at Skyroot Aerospace; former ISRO avionics engineer.",
+    "timeline": [
+      {
+        "org": "Skyroot Aerospace",
+        "role": "Co-founder & COO",
+        "from": "2018",
+        "to": "Present",
+        "source": "https://skyroot.in"
+      },
+      {
+        "org": "ISRO",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2018",
+        "source": "https://skyroot.in"
+      }
+    ]
+  },
+  {
+    "id": "per_ather_1",
+    "startup_id": "st_ather",
+    "name": "Tarun Mehta",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.atherenergy.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Ather Energy.",
+    "timeline": [
+      {
+        "org": "Ather Energy",
+        "role": "Co-founder & CEO",
+        "from": "2013",
+        "to": "Present",
+        "source": "https://www.atherenergy.com"
+      },
+      {
+        "org": "Ashok Leyland",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2013",
+        "source": "https://www.atherenergy.com"
+      }
+    ]
+  },
+  {
+    "id": "per_ather_2",
+    "startup_id": "st_ather",
+    "name": "Swapnil Jain",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.atherenergy.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Ather Energy; leads vehicle and software engineering.",
+    "timeline": [
+      {
+        "org": "Ather Energy",
+        "role": "Co-founder & CTO",
+        "from": "2013",
+        "to": "Present",
+        "source": "https://www.atherenergy.com"
+      },
+      {
+        "org": "General Motors",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2013",
+        "source": "https://www.atherenergy.com"
+      }
+    ]
+  },
+  {
+    "id": "per_qure_1",
+    "startup_id": "st_qure",
+    "name": "Prashant Warier",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.qure.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Qure.ai; PhD in Operations Research from Georgia Tech.",
+    "timeline": [
+      {
+        "org": "Qure.ai",
+        "role": "Co-founder & CEO",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://www.qure.ai"
+      },
+      {
+        "org": "Fractal Analytics",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2016",
+        "source": "https://www.qure.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_qure_2",
+    "startup_id": "st_qure",
+    "name": "Pooja Rao",
+    "role": "Co-founder & Head of R&D",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.qure.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Qure.ai; physician and computational neuroscientist.",
+    "timeline": [
+      {
+        "org": "Qure.ai",
+        "role": "Co-founder & Head of R&D",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://www.qure.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_cashfree_1",
+    "startup_id": "st_cashfree",
+    "name": "Akash Sinha",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.cashfree.com",
+      "github": "https://github.com/akashsinha"
+    },
+    "github_handle": "akashsinha",
+    "bio_short": "Co-founder & CEO at Cashfree Payments.",
+    "timeline": [
+      {
+        "org": "Cashfree Payments",
+        "role": "Co-founder & CEO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://www.cashfree.com"
+      },
+      {
+        "org": "Amazon",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://www.cashfree.com"
+      }
+    ]
+  },
+  {
+    "id": "per_cashfree_2",
+    "startup_id": "st_cashfree",
+    "name": "Reeju Datta",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.cashfree.com",
+      "github": "https://github.com/reejudatta"
+    },
+    "github_handle": "reejudatta",
+    "bio_short": "Co-founder at Cashfree Payments; leads core payments product & partnerships.",
+    "timeline": [
+      {
+        "org": "Cashfree Payments",
+        "role": "Co-founder",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://www.cashfree.com"
+      },
+      {
+        "org": "BankBazaar",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://www.cashfree.com"
+      }
+    ]
+  },
+  {
+    "id": "per_juspay_1",
+    "startup_id": "st_juspay",
+    "name": "Vimal Kumar",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://juspay.in",
+      "github": "https://github.com/vimalkumar"
+    },
+    "github_handle": "vimalkumar",
+    "bio_short": "Co-founder & CEO at Juspay; championed functional programming for financial reliability.",
+    "timeline": [
+      {
+        "org": "Juspay",
+        "role": "Co-founder & CEO",
+        "from": "2012",
+        "to": "Present",
+        "source": "https://juspay.in"
+      },
+      {
+        "org": "Amazon",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2012",
+        "source": "https://juspay.in"
+      }
+    ]
+  },
+  {
+    "id": "per_juspay_2",
+    "startup_id": "st_juspay",
+    "name": "Sheetal Lalwani",
+    "role": "Co-founder & COO",
+    "is_founder": true,
+    "links": {
+      "site": "https://juspay.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & COO at Juspay.",
+    "timeline": [
+      {
+        "org": "Juspay",
+        "role": "Co-founder & COO",
+        "from": "2012",
+        "to": "Present",
+        "source": "https://juspay.in"
+      },
+      {
+        "org": "Amazon",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2012",
+        "source": "https://juspay.in"
+      }
+    ]
+  },
+  {
+    "id": "per_groww_1",
+    "startup_id": "st_groww",
+    "name": "Lalit Keshre",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://groww.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Groww; previously product leader at Flipkart.",
+    "timeline": [
+      {
+        "org": "Groww",
+        "role": "Co-founder & CEO",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://groww.in"
+      },
+      {
+        "org": "Flipkart",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2016",
+        "source": "https://groww.in"
+      }
+    ]
+  },
+  {
+    "id": "per_groww_2",
+    "startup_id": "st_groww",
+    "name": "Neeraj Singh",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://groww.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Groww; former engineering leader at Flipkart.",
+    "timeline": [
+      {
+        "org": "Groww",
+        "role": "Co-founder & CTO",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://groww.in"
+      },
+      {
+        "org": "Flipkart",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2016",
+        "source": "https://groww.in"
+      }
+    ]
+  },
+  {
+    "id": "per_cred_1",
+    "startup_id": "st_cred",
+    "name": "Kunal Shah",
+    "role": "Founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://cred.club"
+    },
+    "github_handle": "",
+    "bio_short": "Founder of CRED and FreeCharge.",
+    "timeline": [
+      {
+        "org": "CRED",
+        "role": "Founder & CEO",
+        "from": "2018",
+        "to": "Present",
+        "source": "https://cred.club"
+      },
+      {
+        "org": "FreeCharge",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2018",
+        "source": "https://cred.club"
+      }
+    ]
+  },
+  {
+    "id": "per_khatabook_1",
+    "startup_id": "st_khatabook",
+    "name": "Ravish Naresh",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://khatabook.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Khatabook; previously co-founded Housing.com.",
+    "timeline": [
+      {
+        "org": "Khatabook",
+        "role": "Co-founder & CEO",
+        "from": "2018",
+        "to": "Present",
+        "source": "https://khatabook.com"
+      },
+      {
+        "org": "Housing.com",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2018",
+        "source": "https://khatabook.com"
+      }
+    ]
+  },
+  {
+    "id": "per_khatabook_2",
+    "startup_id": "st_khatabook",
+    "name": "Jaideep Poonia",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://khatabook.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Khatabook.",
+    "timeline": [
+      {
+        "org": "Khatabook",
+        "role": "Co-founder & CTO",
+        "from": "2018",
+        "to": "Present",
+        "source": "https://khatabook.com"
+      },
+      {
+        "org": "Housing.com",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2018",
+        "source": "https://khatabook.com"
+      }
+    ]
+  },
+  {
+    "id": "per_fi_1",
+    "startup_id": "st_fi",
+    "name": "Sujith Narayanan",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://fi.money"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Fi; previously led Google Pay India.",
+    "timeline": [
+      {
+        "org": "Fi Money",
+        "role": "Co-founder & CEO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://fi.money"
+      },
+      {
+        "org": "Google",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://fi.money"
+      }
+    ]
+  },
+  {
+    "id": "per_fi_2",
+    "startup_id": "st_fi",
+    "name": "Sumit Gwalani",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://fi.money"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Fi; previously engineering & product leader on Google Tez/Pay.",
+    "timeline": [
+      {
+        "org": "Fi Money",
+        "role": "Co-founder & CTO",
+        "from": "2019",
+        "to": "Present",
+        "source": "https://fi.money"
+      },
+      {
+        "org": "Google",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2019",
+        "source": "https://fi.money"
+      }
+    ]
+  },
+  {
+    "id": "per_jar_1",
+    "startup_id": "st_jar",
+    "name": "Nishchay AG",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.myjar.app"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Jar.",
+    "timeline": [
+      {
+        "org": "Jar",
+        "role": "Co-founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.myjar.app"
+      },
+      {
+        "org": "Bounce",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.myjar.app"
+      }
+    ]
+  },
+  {
+    "id": "per_jar_2",
+    "startup_id": "st_jar",
+    "name": "Misbah Ashraf",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.myjar.app"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Jar; previously founded Marsplay.",
+    "timeline": [
+      {
+        "org": "Jar",
+        "role": "Co-founder",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.myjar.app"
+      },
+      {
+        "org": "Marsplay",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.myjar.app"
+      }
+    ]
+  },
+  {
+    "id": "per_hyperverge_1",
+    "startup_id": "st_hyperverge",
+    "name": "Kedar Kulkarni",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.hyperverge.co"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at HyperVerge; started HyperVerge out of IIT Madras CFI.",
+    "timeline": [
+      {
+        "org": "HyperVerge",
+        "role": "Co-founder & CEO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://www.hyperverge.co"
+      }
+    ]
+  },
+  {
+    "id": "per_hyperverge_2",
+    "startup_id": "st_hyperverge",
+    "name": "Vignesh Girishankar",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.hyperverge.co"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at HyperVerge; computer vision and deep learning systems.",
+    "timeline": [
+      {
+        "org": "HyperVerge",
+        "role": "Co-founder",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://www.hyperverge.co"
+      }
+    ]
+  },
+  {
+    "id": "per_bureau_1",
+    "startup_id": "st_bureau",
+    "name": "Ranjan Reddy",
+    "role": "Founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.bureau.id"
+    },
+    "github_handle": "",
+    "bio_short": "Founder & CEO at Bureau; previously founded Payswiff/Qwikcilver leadership.",
+    "timeline": [
+      {
+        "org": "Bureau",
+        "role": "Founder & CEO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://www.bureau.id"
+      },
+      {
+        "org": "Qwikcilver",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://www.bureau.id"
+      }
+    ]
+  },
+  {
+    "id": "per_orangehealth_1",
+    "startup_id": "st_orangehealth",
+    "name": "Dhruv Gupta",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.orangehealth.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Orange Health Labs; previously product & ops leader at Practo.",
+    "timeline": [
+      {
+        "org": "Orange Health Labs",
+        "role": "Co-founder",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://www.orangehealth.in"
+      },
+      {
+        "org": "Practo",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://www.orangehealth.in"
+      }
+    ]
+  },
+  {
+    "id": "per_orangehealth_2",
+    "startup_id": "st_orangehealth",
+    "name": "Tarun Bhambra",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.orangehealth.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Orange Health Labs.",
+    "timeline": [
+      {
+        "org": "Orange Health Labs",
+        "role": "Co-founder",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://www.orangehealth.in"
+      },
+      {
+        "org": "Practo",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://www.orangehealth.in"
+      }
+    ]
+  },
+  {
+    "id": "per_dozee_1",
+    "startup_id": "st_dozee",
+    "name": "Mudit Dandwate",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.dozee.health"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Dozee; mechanical/systems engineer from IIT Bombay.",
+    "timeline": [
+      {
+        "org": "Dozee",
+        "role": "Co-founder & CEO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://www.dozee.health"
+      },
+      {
+        "org": "Altair",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://www.dozee.health"
+      }
+    ]
+  },
+  {
+    "id": "per_dozee_2",
+    "startup_id": "st_dozee",
+    "name": "Gaurav Parchani",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.dozee.health"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Dozee; leads sensor algorithms and clinical AI.",
+    "timeline": [
+      {
+        "org": "Dozee",
+        "role": "Co-founder & CTO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://www.dozee.health"
+      },
+      {
+        "org": "Altair",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://www.dozee.health"
+      }
+    ]
+  },
+  {
+    "id": "per_murf_1",
+    "startup_id": "st_murf",
+    "name": "Ankur Edkie",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://murf.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Murf AI.",
+    "timeline": [
+      {
+        "org": "Murf AI",
+        "role": "Co-founder & CEO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://murf.ai"
+      },
+      {
+        "org": "TCS",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://murf.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_murf_2",
+    "startup_id": "st_murf",
+    "name": "Sneha Roy",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://murf.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Murf AI.",
+    "timeline": [
+      {
+        "org": "Murf AI",
+        "role": "Co-founder",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://murf.ai"
+      },
+      {
+        "org": "Google",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://murf.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_murf_3",
+    "startup_id": "st_murf",
+    "name": "Divyanshu Pandey",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://murf.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Murf AI; leads speech AI engineering.",
+    "timeline": [
+      {
+        "org": "Murf AI",
+        "role": "Co-founder & CTO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://murf.ai"
+      },
+      {
+        "org": "Walmart",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://murf.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_devrev_1",
+    "startup_id": "st_devrev",
+    "name": "Dheeraj Pandey",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://devrev.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at DevRev; previously co-founded Nutanix.",
+    "timeline": [
+      {
+        "org": "DevRev",
+        "role": "Co-founder & CEO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://devrev.ai"
+      },
+      {
+        "org": "Nutanix",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://devrev.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_devrev_2",
+    "startup_id": "st_devrev",
+    "name": "Manoj Agarwal",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://devrev.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at DevRev; previously SVP Engineering at Nutanix.",
+    "timeline": [
+      {
+        "org": "DevRev",
+        "role": "Co-founder & CTO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://devrev.ai"
+      },
+      {
+        "org": "Nutanix",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://devrev.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_scrut_1",
+    "startup_id": "st_scrut",
+    "name": "Aayush Ghosh Choudhury",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.scrut.io"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Scrut Automation.",
+    "timeline": [
+      {
+        "org": "Scrut Automation",
+        "role": "Co-founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.scrut.io"
+      },
+      {
+        "org": "Happay",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.scrut.io"
+      }
+    ]
+  },
+  {
+    "id": "per_scrut_2",
+    "startup_id": "st_scrut",
+    "name": "Jayesh Gadewar",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.scrut.io"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Scrut Automation.",
+    "timeline": [
+      {
+        "org": "Scrut Automation",
+        "role": "Co-founder & CTO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.scrut.io"
+      },
+      {
+        "org": "Urban Company",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.scrut.io"
+      }
+    ]
+  },
+  {
+    "id": "per_porter_1",
+    "startup_id": "st_porter",
+    "name": "Pranav Goel",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://porter.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Porter.",
+    "timeline": [
+      {
+        "org": "Porter",
+        "role": "Co-founder & CEO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://porter.in"
+      },
+      {
+        "org": "J.P. Morgan",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://porter.in"
+      }
+    ]
+  },
+  {
+    "id": "per_porter_2",
+    "startup_id": "st_porter",
+    "name": "Uttam Digga",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://porter.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Porter.",
+    "timeline": [
+      {
+        "org": "Porter",
+        "role": "Co-founder",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://porter.in"
+      }
+    ]
+  },
+  {
+    "id": "per_shiprocket_1",
+    "startup_id": "st_shiprocket",
+    "name": "Saahil Goel",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.shiprocket.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Shiprocket.",
+    "timeline": [
+      {
+        "org": "Shiprocket",
+        "role": "Co-founder & CEO",
+        "from": "2017",
+        "to": "Present",
+        "source": "https://www.shiprocket.in"
+      }
+    ]
+  },
+  {
+    "id": "per_shiprocket_2",
+    "startup_id": "st_shiprocket",
+    "name": "Gautam Kapoor",
+    "role": "Co-founder & COO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.shiprocket.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Shiprocket.",
+    "timeline": [
+      {
+        "org": "Shiprocket",
+        "role": "Co-founder & COO",
+        "from": "2017",
+        "to": "Present",
+        "source": "https://www.shiprocket.in"
+      }
+    ]
+  },
+  {
+    "id": "per_darwinbox_1",
+    "startup_id": "st_darwinbox",
+    "name": "Chaitanya Peddi",
+    "role": "Co-founder & Product",
+    "is_founder": true,
+    "links": {
+      "site": "https://darwinbox.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Darwinbox; leads product and engineering.",
+    "timeline": [
+      {
+        "org": "Darwinbox",
+        "role": "Co-founder & Product",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://darwinbox.com"
+      },
+      {
+        "org": "EY",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://darwinbox.com"
+      }
+    ]
+  },
+  {
+    "id": "per_darwinbox_2",
+    "startup_id": "st_darwinbox",
+    "name": "Jayant Paleti",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://darwinbox.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Darwinbox.",
+    "timeline": [
+      {
+        "org": "Darwinbox",
+        "role": "Co-founder",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://darwinbox.com"
+      },
+      {
+        "org": "EY",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://darwinbox.com"
+      }
+    ]
+  },
+  {
+    "id": "per_whatfix_1",
+    "startup_id": "st_whatfix",
+    "name": "Khadim Batti",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://whatfix.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Whatfix.",
+    "timeline": [
+      {
+        "org": "Whatfix",
+        "role": "Co-founder & CEO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://whatfix.com"
+      },
+      {
+        "org": "Huawei",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://whatfix.com"
+      }
+    ]
+  },
+  {
+    "id": "per_whatfix_2",
+    "startup_id": "st_whatfix",
+    "name": "Vara Kumar",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://whatfix.com",
+      "github": "https://github.com/varakumar"
+    },
+    "github_handle": "varakumar",
+    "bio_short": "Co-founder & CTO at Whatfix; leads product engineering.",
+    "timeline": [
+      {
+        "org": "Whatfix",
+        "role": "Co-founder & CTO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://whatfix.com"
+      },
+      {
+        "org": "Huawei",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://whatfix.com"
+      }
+    ]
+  },
+  {
+    "id": "per_chargebee_1",
+    "startup_id": "st_chargebee",
+    "name": "Krish Subramanian",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.chargebee.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Chargebee.",
+    "timeline": [
+      {
+        "org": "Chargebee",
+        "role": "Co-founder & CEO",
+        "from": "2011",
+        "to": "Present",
+        "source": "https://www.chargebee.com"
+      },
+      {
+        "org": "Zoho",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2011",
+        "source": "https://www.chargebee.com"
+      }
+    ]
+  },
+  {
+    "id": "per_chargebee_2",
+    "startup_id": "st_chargebee",
+    "name": "KP Saravanan",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.chargebee.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Chargebee.",
+    "timeline": [
+      {
+        "org": "Chargebee",
+        "role": "Co-founder & CTO",
+        "from": "2011",
+        "to": "Present",
+        "source": "https://www.chargebee.com"
+      },
+      {
+        "org": "Zoho",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2011",
+        "source": "https://www.chargebee.com"
+      }
+    ]
+  },
+  {
+    "id": "per_moengage_1",
+    "startup_id": "st_moengage",
+    "name": "Raviteja Dodda",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.moengage.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at MoEngage.",
+    "timeline": [
+      {
+        "org": "MoEngage",
+        "role": "Co-founder & CEO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://www.moengage.com"
+      },
+      {
+        "org": "DelightCircle",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://www.moengage.com"
+      }
+    ]
+  },
+  {
+    "id": "per_moengage_2",
+    "startup_id": "st_moengage",
+    "name": "Yashwanth Kumar",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.moengage.com",
+      "github": "https://github.com/yashwanthk"
+    },
+    "github_handle": "yashwanthk",
+    "bio_short": "Co-founder & CTO at MoEngage; leads core platform architecture.",
+    "timeline": [
+      {
+        "org": "MoEngage",
+        "role": "Co-founder & CTO",
+        "from": "2014",
+        "to": "Present",
+        "source": "https://www.moengage.com"
+      },
+      {
+        "org": "DelightCircle",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2014",
+        "source": "https://www.moengage.com"
+      }
+    ]
+  },
+  {
+    "id": "per_clevertap_1",
+    "startup_id": "st_clevertap",
+    "name": "Anand Jain",
+    "role": "Co-founder & CPO",
+    "is_founder": true,
+    "links": {
+      "site": "https://clevertap.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at CleverTap; previously co-founded Burrp.",
+    "timeline": [
+      {
+        "org": "CleverTap",
+        "role": "Co-founder & CPO",
+        "from": "2013",
+        "to": "Present",
+        "source": "https://clevertap.com"
+      },
+      {
+        "org": "Burrp",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2013",
+        "source": "https://clevertap.com"
+      }
+    ]
+  },
+  {
+    "id": "per_clevertap_2",
+    "startup_id": "st_clevertap",
+    "name": "Suresh Kondamudi",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://clevertap.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at CleverTap; leads TesseractDB and core distributed systems.",
+    "timeline": [
+      {
+        "org": "CleverTap",
+        "role": "Co-founder & CTO",
+        "from": "2013",
+        "to": "Present",
+        "source": "https://clevertap.com"
+      },
+      {
+        "org": "Network18",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2013",
+        "source": "https://clevertap.com"
+      }
+    ]
+  },
+  {
+    "id": "per_uniphore_1",
+    "startup_id": "st_uniphore",
+    "name": "Umesh Sachdev",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.uniphore.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Uniphore.",
+    "timeline": [
+      {
+        "org": "Uniphore",
+        "role": "Co-founder & CEO",
+        "from": "2008",
+        "to": "Present",
+        "source": "https://www.uniphore.com"
+      }
+    ]
+  },
+  {
+    "id": "per_uniphore_2",
+    "startup_id": "st_uniphore",
+    "name": "Ravi Saraogi",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.uniphore.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Uniphore.",
+    "timeline": [
+      {
+        "org": "Uniphore",
+        "role": "Co-founder",
+        "from": "2008",
+        "to": "Present",
+        "source": "https://www.uniphore.com"
+      }
+    ]
+  },
+  {
+    "id": "per_dhiwise_1",
+    "startup_id": "st_dhiwise",
+    "name": "Vishal Virani",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.dhiwise.com",
+      "github": "https://github.com/vishalvirani"
+    },
+    "github_handle": "vishalvirani",
+    "bio_short": "Co-founder & CEO at DhiWise.",
+    "timeline": [
+      {
+        "org": "DhiWise",
+        "role": "Co-founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.dhiwise.com"
+      },
+      {
+        "org": "Coruscate",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.dhiwise.com"
+      }
+    ]
+  },
+  {
+    "id": "per_dhiwise_2",
+    "startup_id": "st_dhiwise",
+    "name": "Rahul Shingala",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.dhiwise.com",
+      "github": "https://github.com/rahulshingala"
+    },
+    "github_handle": "rahulshingala",
+    "bio_short": "Co-founder & CTO at DhiWise.",
+    "timeline": [
+      {
+        "org": "DhiWise",
+        "role": "Co-founder & CTO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.dhiwise.com"
+      },
+      {
+        "org": "Coruscate",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.dhiwise.com"
+      }
+    ]
+  },
+  {
+    "id": "per_toplyne_1",
+    "startup_id": "st_toplyne",
+    "name": "Rishabh Ladha",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.toplyne.io"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Toplyne.",
+    "timeline": [
+      {
+        "org": "Toplyne",
+        "role": "Co-founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.toplyne.io"
+      },
+      {
+        "org": "Sequoia India",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.toplyne.io"
+      }
+    ]
+  },
+  {
+    "id": "per_toplyne_2",
+    "startup_id": "st_toplyne",
+    "name": "Ruchin Kulkarni",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.toplyne.io"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Toplyne.",
+    "timeline": [
+      {
+        "org": "Toplyne",
+        "role": "Co-founder & CTO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.toplyne.io"
+      },
+      {
+        "org": "Zoomcar",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2021",
+        "source": "https://www.toplyne.io"
+      }
+    ]
+  },
+  {
+    "id": "per_finbox_1",
+    "startup_id": "st_finbox",
+    "name": "Rajat Deshpande",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://finbox.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at FinBox.",
+    "timeline": [
+      {
+        "org": "FinBox",
+        "role": "Co-founder & CEO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://finbox.in"
+      },
+      {
+        "org": "Snapdeal",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://finbox.in"
+      }
+    ]
+  },
+  {
+    "id": "per_finbox_2",
+    "startup_id": "st_finbox",
+    "name": "Anant Deshpande",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://finbox.in",
+      "github": "https://github.com/anantdeshpande"
+    },
+    "github_handle": "anantdeshpande",
+    "bio_short": "Co-founder & CTO at FinBox.",
+    "timeline": [
+      {
+        "org": "FinBox",
+        "role": "Co-founder & CTO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://finbox.in"
+      },
+      {
+        "org": "Tower Research",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2015",
+        "source": "https://finbox.in"
+      }
+    ]
+  },
+  {
+    "id": "per_digio_1",
+    "startup_id": "st_digio",
+    "name": "Sanket Nayak",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.digio.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Digio.",
+    "timeline": [
+      {
+        "org": "Digio",
+        "role": "Co-founder & CEO",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://www.digio.in"
+      },
+      {
+        "org": "Razorpay",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2016",
+        "source": "https://www.digio.in"
+      }
+    ]
+  },
+  {
+    "id": "per_digio_2",
+    "startup_id": "st_digio",
+    "name": "Abhinav Parashar",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.digio.in"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Digio.",
+    "timeline": [
+      {
+        "org": "Digio",
+        "role": "Co-founder & CTO",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://www.digio.in"
+      },
+      {
+        "org": "Flipkart",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2016",
+        "source": "https://www.digio.in"
+      }
+    ]
+  },
+  {
+    "id": "per_signzy_1",
+    "startup_id": "st_signzy",
+    "name": "Ankit Ratan",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.signzy.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Signzy.",
+    "timeline": [
+      {
+        "org": "Signzy",
+        "role": "Co-founder & CEO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://www.signzy.com"
+      }
+    ]
+  },
+  {
+    "id": "per_signzy_2",
+    "startup_id": "st_signzy",
+    "name": "Arpit Ratan",
+    "role": "Co-founder & CBO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.signzy.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Signzy; handles regtech and enterprise adoption.",
+    "timeline": [
+      {
+        "org": "Signzy",
+        "role": "Co-founder & CBO",
+        "from": "2015",
+        "to": "Present",
+        "source": "https://www.signzy.com"
+      }
+    ]
+  },
+  {
+    "id": "per_exotel_1",
+    "startup_id": "st_exotel",
+    "name": "Shivakumar Ganesan",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://exotel.com",
+      "github": "https://github.com/shivku"
+    },
+    "github_handle": "shivku",
+    "bio_short": "Co-founder & CEO at Exotel.",
+    "timeline": [
+      {
+        "org": "Exotel",
+        "role": "Co-founder & CEO",
+        "from": "2011",
+        "to": "Present",
+        "source": "https://exotel.com"
+      },
+      {
+        "org": "Yahoo",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2011",
+        "source": "https://exotel.com"
+      }
+    ]
+  },
+  {
+    "id": "per_yellowai_1",
+    "startup_id": "st_yellowai",
+    "name": "Raghu Ravinutala",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://yellow.ai"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Yellow.ai.",
+    "timeline": [
+      {
+        "org": "Yellow.ai",
+        "role": "Co-founder & CEO",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://yellow.ai"
+      },
+      {
+        "org": "Broadcom",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2016",
+        "source": "https://yellow.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_yellowai_2",
+    "startup_id": "st_yellowai",
+    "name": "Rashid Khan",
+    "role": "Co-founder & CPO",
+    "is_founder": true,
+    "links": {
+      "site": "https://yellow.ai",
+      "github": "https://github.com/rashidkhan"
+    },
+    "github_handle": "rashidkhan",
+    "bio_short": "Co-founder & CPO at Yellow.ai.",
+    "timeline": [
+      {
+        "org": "Yellow.ai",
+        "role": "Co-founder & CPO",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://yellow.ai"
+      },
+      {
+        "org": "EdgeVerve",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2016",
+        "source": "https://yellow.ai"
+      }
+    ]
+  },
+  {
+    "id": "per_delhivery_1",
+    "startup_id": "st_delhivery",
+    "name": "Sahil Barua",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.delhivery.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Delhivery.",
+    "timeline": [
+      {
+        "org": "Delhivery",
+        "role": "Co-founder & CEO",
+        "from": "2011",
+        "to": "Present",
+        "source": "https://www.delhivery.com"
+      },
+      {
+        "org": "Bain",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2011",
+        "source": "https://www.delhivery.com"
+      }
+    ]
+  },
+  {
+    "id": "per_delhivery_2",
+    "startup_id": "st_delhivery",
+    "name": "Kapil Bharati",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.delhivery.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Delhivery; leads logistics engineering.",
+    "timeline": [
+      {
+        "org": "Delhivery",
+        "role": "Co-founder & CTO",
+        "from": "2011",
+        "to": "Present",
+        "source": "https://www.delhivery.com"
+      },
+      {
+        "org": "Sapient",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2011",
+        "source": "https://www.delhivery.com"
+      }
+    ]
+  },
+  {
+    "id": "per_zepto_1",
+    "startup_id": "st_zepto",
+    "name": "Aadit Palicha",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.zeptonow.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Zepto.",
+    "timeline": [
+      {
+        "org": "Zepto",
+        "role": "Co-founder & CEO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.zeptonow.com"
+      }
+    ]
+  },
+  {
+    "id": "per_zepto_2",
+    "startup_id": "st_zepto",
+    "name": "Kaivalya Vohra",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.zeptonow.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CTO at Zepto; oversees product and supply-chain engineering.",
+    "timeline": [
+      {
+        "org": "Zepto",
+        "role": "Co-founder & CTO",
+        "from": "2021",
+        "to": "Present",
+        "source": "https://www.zeptonow.com"
+      }
+    ]
+  },
+  {
+    "id": "per_dukaan_1",
+    "startup_id": "st_dukaan",
+    "name": "Suumit Shah",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://mydukaan.io",
+      "github": "https://github.com/suumit"
+    },
+    "github_handle": "suumit",
+    "bio_short": "Co-founder & CEO at Dukaan.",
+    "timeline": [
+      {
+        "org": "Dukaan",
+        "role": "Co-founder & CEO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://mydukaan.io"
+      },
+      {
+        "org": "Risemetric",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://mydukaan.io"
+      }
+    ]
+  },
+  {
+    "id": "per_dukaan_2",
+    "startup_id": "st_dukaan",
+    "name": "Subhash Choudhary",
+    "role": "Co-founder & CTO",
+    "is_founder": true,
+    "links": {
+      "site": "https://mydukaan.io",
+      "github": "https://github.com/subhashchy"
+    },
+    "github_handle": "subhashchy",
+    "bio_short": "Co-founder & CTO at Dukaan; leads infrastructure and engineering.",
+    "timeline": [
+      {
+        "org": "Dukaan",
+        "role": "Co-founder & CTO",
+        "from": "2020",
+        "to": "Present",
+        "source": "https://mydukaan.io"
+      },
+      {
+        "org": "RedHat",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2020",
+        "source": "https://mydukaan.io"
+      }
+    ]
+  },
+  {
+    "id": "per_e2enetworks_1",
+    "startup_id": "st_e2enetworks",
+    "name": "Tarun Dua",
+    "role": "Co-founder & MD",
+    "is_founder": true,
+    "links": {
+      "site": "https://www.e2enetworks.com",
+      "github": "https://github.com/tarundua"
+    },
+    "github_handle": "tarundua",
+    "bio_short": "Co-founder & MD at E2E Networks; longtime Indian Linux/cloud infra builder.",
+    "timeline": [
+      {
+        "org": "E2E Networks",
+        "role": "Co-founder & MD",
+        "from": "2009",
+        "to": "Present",
+        "source": "https://www.e2enetworks.com"
+      },
+      {
+        "org": "Yahoo",
+        "role": "Earlier role",
+        "from": "",
+        "to": "2009",
+        "source": "https://www.e2enetworks.com"
+      }
+    ]
+  },
+  {
+    "id": "per_detect_1",
+    "startup_id": "st_detect",
+    "name": "Daniel Raj David",
+    "role": "Co-founder & CEO",
+    "is_founder": true,
+    "links": {
+      "site": "https://detecttechnologies.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder & CEO at Detect Technologies.",
+    "timeline": [
+      {
+        "org": "Detect Technologies",
+        "role": "Co-founder & CEO",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://detecttechnologies.com"
+      }
+    ]
+  },
+  {
+    "id": "per_detect_2",
+    "startup_id": "st_detect",
+    "name": "Tarun Mishra",
+    "role": "Co-founder",
+    "is_founder": true,
+    "links": {
+      "site": "https://detecttechnologies.com"
+    },
+    "github_handle": "",
+    "bio_short": "Co-founder at Detect Technologies.",
+    "timeline": [
+      {
+        "org": "Detect Technologies",
+        "role": "Co-founder",
+        "from": "2016",
+        "to": "Present",
+        "source": "https://detecttechnologies.com"
+      }
+    ]
+  }
+]
